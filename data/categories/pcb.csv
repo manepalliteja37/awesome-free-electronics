@@ -26,6 +26,7 @@ https://ra3xdh.github.io/,Qucs-S,pcb;tool;open-source;simulation,"GPL circuit si
 https://saturnpcb.com/saturn-pcb-toolkit/,Saturn PCB Toolkit,pcb;tool;calculator;free (proprietary),"Freeware Windows calculator suite for trace current (IPC-2152), via current, impedance, crosstalk and more."
 https://www.protoexpress.com/tools/,Sierra Circuits PCB Tools,pcb;tool;calculator;free (proprietary),"Free online calculators for impedance, trace width, via design and stack-ups from a PCB fab house."
 https://jlcpcb.com/impedance,JLCPCB Impedance Calculator,pcb;tool;calculator;free (proprietary),Free online controlled-impedance calculator using JLCPCB's real stack-ups.
+https://kit.chcbz.net/tools/pcb-bom-placement-designator-check/,PCB BOM vs placement designator check,pcb;tool;free (proprietary);assembly,"Compares fitted and do-not-populate designators with a placement export for one board revision, using mapped TSV locally in the browser without uploads."
 https://gitlab.com/kicad/libraries/kicad-symbols,KiCad Official Symbol Library,pcb;library;open-source,Official CC-BY-SA KiCad schematic symbol library maintained by the KiCad librarians.
 https://gitlab.com/kicad/libraries/kicad-footprints,KiCad Official Footprint Library,pcb;library;open-source,Official KiCad footprint library following the KiCad Library Conventions.
 https://gitlab.com/kicad/libraries/kicad-packages3D,KiCad Official 3D Models,pcb;library;open-source,Official STEP/WRL 3D models matching KiCad footprints for 3D views and MCAD export.

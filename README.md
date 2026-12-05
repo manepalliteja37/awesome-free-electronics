@@ -1,6 +1,6 @@
 # Awesome Free Electronics ⚡
 
-![Resources](https://img.shields.io/badge/resources-1109-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
+![Resources](https://img.shields.io/badge/resources-1110-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
 
 A curated list of **free and open-source** electronics tools, simulators, calculators, blogs, YouTube channels, courses, free assets and project-based-learning (PBL) projects, from basic electronics to analog, digital, PCB design, embedded systems, IoT, VLSI, FPGA, robotics, PLC, RF, power electronics and more.
 
@@ -10,7 +10,7 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 
 - [🔌 Basics & Analog Electronics](#basics--analog-electronics) (70)
 - [🧮 Digital Electronics, FPGA & VLSI](#digital-electronics-fpga--vlsi) (69)
-- [🟩 PCB Design](#pcb-design) (55)
+- [🟩 PCB Design](#pcb-design) (56)
 - [📟 Embedded Systems & IoT](#embedded-systems--iot) (80)
 - [🤖 Robotics, PLC, Drones & Motor Control](#robotics-plc-drones--motor-control) (81)
 - [📡 RF, SDR, Antennas & DSP](#rf-sdr-antennas--dsp) (55)
@@ -206,6 +206,7 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 | [Saturn PCB Toolkit](https://saturnpcb.com/saturn-pcb-toolkit/) | Freeware Windows calculator suite for trace current (IPC-2152), via current, impedance, crosstalk and more. | `pcb` `tool` `calculator` `free (proprietary)` |
 | [Sierra Circuits PCB Tools](https://www.protoexpress.com/tools/) | Free online calculators for impedance, trace width, via design and stack-ups from a PCB fab house. | `pcb` `tool` `calculator` `free (proprietary)` |
 | [JLCPCB Impedance Calculator](https://jlcpcb.com/impedance) | Free online controlled-impedance calculator using JLCPCB's real stack-ups. | `pcb` `tool` `calculator` `free (proprietary)` |
+| [PCB BOM vs placement designator check](https://kit.chcbz.net/tools/pcb-bom-placement-designator-check/) | Compares fitted and do-not-populate designators with a placement export for one board revision, using mapped TSV locally in the browser without uploads. | `pcb` `tool` `free (proprietary)` `assembly` |
 | [KiCad Official Symbol Library](https://gitlab.com/kicad/libraries/kicad-symbols) | Official CC-BY-SA KiCad schematic symbol library maintained by the KiCad librarians. | `pcb` `library` `open-source` |
 | [KiCad Official Footprint Library](https://gitlab.com/kicad/libraries/kicad-footprints) | Official KiCad footprint library following the KiCad Library Conventions. | `pcb` `library` `open-source` |
 | [KiCad Official 3D Models](https://gitlab.com/kicad/libraries/kicad-packages3D) | Official STEP/WRL 3D models matching KiCad footprints for 3D views and MCAD export. | `pcb` `library` `open-source` |
