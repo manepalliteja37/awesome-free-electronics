@@ -1,6 +1,6 @@
 # Awesome Free Electronics ⚡
 
-![Resources](https://img.shields.io/badge/resources-1109-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
+![Resources](https://img.shields.io/badge/resources-1123-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
 
 A curated list of **free and open-source** electronics tools, simulators, calculators, blogs, YouTube channels, courses, free assets and project-based-learning (PBL) projects, from basic electronics to analog, digital, PCB design, embedded systems, IoT, VLSI, FPGA, robotics, PLC, RF, power electronics and more.
 
@@ -19,7 +19,7 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 - [🧾 Calculators & Reference Tools](#calculators--reference-tools) (48)
 - [🗂️ PCB Community Projects & Free Assets](#pcb-community-projects--free-assets) (60)
 - [📺 YouTube, Blogs, Courses, Communities & AI-Built Tools](#youtube-blogs-courses-communities--ai-built-tools) (63)
-- [🆕 Latest Additions](#latest-additions) (409)
+- [🆕 Latest Additions](#latest-additions) (423)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -1214,6 +1214,20 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 | [ggwave](https://github.com/ggerganov/ggwave) | Tiny library for transmitting small data payloads over sound using FSK, running on MCUs to browsers. | `dsp` `sensors` `tool` `open-source` `added 2026-12-05` |
 | [pyadi-iio](https://github.com/analogdevicesinc/pyadi-iio) | Analog Devices Python interfaces for PlutoSDR, AD9361 and other IIO RF and sensor hardware. | `rf` `sdr` `tool` `open-source` `added 2026-12-05` |
 | [arduino-audio-tools](https://github.com/pschatzmann/arduino-audio-tools) | Arduino and ESP32 audio library for I2S, ADC and DAC streaming, filtering and codecs. | `dsp` `embedded` `sensors` `tool` `open-source` `added 2026-12-05` |
+| [OpenCircuits](https://editor.opencircuits.net/) | Free open-source browser circuit and ATmega328P Arduino simulator with logic gates, analog parts, waveform inspector and circuit games. | `basics` `digital` `simulator` `open-source` `added 2026-12-06` |
+| [Learn ESP32 (3D workbench)](https://learn-esp32.vercel.app/) | Free no-signup 20-lesson ESP32 tutorial using an interactive 3D workbench, from the maker of Electronics 101. | `embedded` `iot` `course` `ai-built-tool` `added 2026-12-06` |
+| [Kevs Robots: Electronics and IoT pathway](https://www.kevsrobots.com/learn/learning_pathways/electronics.html) | Free 7-course, 103-lesson pathway from voltage and breadboards to I2C/SPI sensors and off-grid LoRa with MeshCore. | `basics` `iot` `course` `added 2026-12-06` |
+| [Kevs Robots free courses](https://www.kevsrobots.com/learn?tag=electronics) | 77 free robotics and electronics courses in 15 pathways, from first two-wheeled robot to arms and walkers. | `robotics` `basics` `course` `youtube` `added 2026-12-06` |
+| [Mokxi Journey](https://mokxi.com/journey) | Free 1,829-lesson roadmap of 266 courses and 61 kits taking you from a first LED circuit to machines you invent. | `basics` `embedded` `course` `added 2026-12-06` |
+| [embedded-iot-mentor](https://github.com/mh-mansouri/embedded-iot-mentor) | MIT-licensed Claude Skill that plans MVP-first IoT builds, picks boards and keeps hardware and firmware separate. | `embedded` `iot` `tool` `ai-built-tool` `open-source` `added 2026-12-06` |
+| [IotMentor YouTube](https://www.youtube.com/@iotmentor) | Short beginner-friendly videos on what IoT builds are made of and how to go from idea to a checked parts list. | `iot` `embedded` `youtube` `added 2026-12-06` |
+| [open robotz](https://openrobotz.com/) | Directory of open-source robots you can build, with licence, open-file coverage, BOM and maintenance status for each. | `robotics` `3d-models` `community` `open-source` `added 2026-12-06` |
+| [Robotheca](https://robotheca.org/) | Open-source robot library of 487 buildable robots with free 3D files, code and parts lists. | `robotics` `3d-models` `community` `open-source` `added 2026-12-06` |
+| [Registry of open 3D-printable robots](https://printedrobotics.cz/en/catalogue/registry) | Catalogue of open 3D-printable robots with licences, actuation, sim models (URDF/MJCF) and maker/school fit scores. | `robotics` `3d-models` `community` `open-source` `added 2026-12-06` |
+| [step.parts](https://github.com/kanezeng/step.parts) | Searchable MIT-licensed directory of open STEP models for fasteners, dev boards, sensors, servos and robot actuators. | `robotics` `pcb` `3d-models` `open-source` `added 2026-12-06` |
+| [GRI robot-models](https://github.com/global-robot-index/robot-models) | Toolkit and library converting URDF/MJCF/Xacro robot descriptions into web-ready glTF with documented joints and licences. | `robotics` `3d-models` `open-source` `added 2026-12-06` |
+| [LeRobotDepot](https://github.com/maximilienroberti/lerobotdepot) | Community list of open-source hardware, components and 3D-printable projects compatible with Hugging Face LeRobot. | `robotics` `3d-models` `community` `open-source` `added 2026-12-06` |
+| [robot-explorer-models](https://github.com/ferrolho/robot-explorer-models) | Collection of robot models for exploring robots in 3D in the browser. | `robotics` `3d-models` `open-source` `added 2026-12-06` |
 
 <sub>[⬆ back to top](#contents)</sub>
 
@@ -1228,4 +1242,4 @@ Found a great free or open-source electronics resource? See [CONTRIBUTING.md](CO
 This list is released under CC0 1.0. Each linked resource keeps its own licence.
 
 
-<sub>Last generated 2026-12-05.</sub>
+<sub>Last generated 2026-12-06.</sub>
