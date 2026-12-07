@@ -1,6 +1,6 @@
 # Awesome Free Electronics ⚡
 
-![Resources](https://img.shields.io/badge/resources-1123-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
+![Resources](https://img.shields.io/badge/resources-1130-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
 
 A curated list of **free and open-source** electronics tools, simulators, calculators, blogs, YouTube channels, courses, free assets and project-based-learning (PBL) projects, from basic electronics to analog, digital, PCB design, embedded systems, IoT, VLSI, FPGA, robotics, PLC, RF, power electronics and more.
 
@@ -19,7 +19,7 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 - [🧾 Calculators & Reference Tools](#calculators--reference-tools) (48)
 - [🗂️ PCB Community Projects & Free Assets](#pcb-community-projects--free-assets) (60)
 - [📺 YouTube, Blogs, Courses, Communities & AI-Built Tools](#youtube-blogs-courses-communities--ai-built-tools) (63)
-- [🆕 Latest Additions](#latest-additions) (423)
+- [🆕 Latest Additions](#latest-additions) (430)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -1228,6 +1228,13 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 | [GRI robot-models](https://github.com/global-robot-index/robot-models) | Toolkit and library converting URDF/MJCF/Xacro robot descriptions into web-ready glTF with documented joints and licences. | `robotics` `3d-models` `open-source` `added 2026-12-06` |
 | [LeRobotDepot](https://github.com/maximilienroberti/lerobotdepot) | Community list of open-source hardware, components and 3D-printable projects compatible with Hugging Face LeRobot. | `robotics` `3d-models` `community` `open-source` `added 2026-12-06` |
 | [robot-explorer-models](https://github.com/ferrolho/robot-explorer-models) | Collection of robot models for exploring robots in 3D in the browser. | `robotics` `3d-models` `open-source` `added 2026-12-06` |
+| [Ohmwork (linjiejim)](https://github.com/linjiejim/ohmwork) | MIT-licensed interactive electronics course with 50+ draggable-slider lessons from Ohm's law to sensors, RF and PCB design. | `basics` `analog` `course` `ai-built-tool` `open-source` `added 2026-12-07` |
+| [SimNodus](https://github.com/RicardoKers/SimNodus) | MIT-licensed desktop mixed-signal simulator combining ngspice analog circuits, digital logic and a Blue Pill STM32 firmware emulator. | `analog` `simulator` `tool` `open-source` `added 2026-12-07` |
+| [BetterSPICE](https://bspicesim.com/) | Free open-source SPICE editor that animates voltage and current while you draw, with ngspice analyses, 17 calculators and a browser version. | `analog` `simulator` `tool` `open-source` `added 2026-12-07` |
+| [opamp-model](https://github.com/SJTU-YONGFU-RESEARCH-GRP/opamp-model) | CC BY 4.0 configurable op-amp, TIA and Gm behavioural macromodels with Python, Verilog-A and ngspice testbenches. | `analog` `tool` `open-source` `added 2026-12-07` |
+| [RustSpice](https://github.com/lab-emi/RustSpice) | Apache-2.0 differentiable SPICE simulator in Rust with sparse solvers and adjoint sensitivity for analog sizing. | `analog` `simulator` `tool` `open-source` `added 2026-12-07` |
+| [Trying Circuit Design with xschem](https://zenn.dev/maehashi/articles/xschem-for-beginners-01) | Beginner-friendly walkthrough of schematic capture and simulation with the open-source xschem tool plus practical tips. | `analog` `blog` `open-source` `added 2026-12-07` |
+| [Ngspice User's Manual v47](https://ngspice.sourceforge.io/docs/ngspice-47-manual.pdf) | Complete reference manual for the open-source ngspice simulator covering analyses, models, XSPICE and KiCad/Xschem integration. | `analog` `simulator` `book` `open-source` `added 2026-12-07` |
 
 <sub>[⬆ back to top](#contents)</sub>
 
@@ -1242,4 +1249,4 @@ Found a great free or open-source electronics resource? See [CONTRIBUTING.md](CO
 This list is released under CC0 1.0. Each linked resource keeps its own licence.
 
 
-<sub>Last generated 2026-12-06.</sub>
+<sub>Last generated 2026-12-07.</sub>
