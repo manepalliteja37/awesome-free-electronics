@@ -1,6 +1,6 @@
 # Awesome Free Electronics ⚡
 
-![Resources](https://img.shields.io/badge/resources-1130-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
+![Resources](https://img.shields.io/badge/resources-1145-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
 
 A curated list of **free and open-source** electronics tools, simulators, calculators, blogs, YouTube channels, courses, free assets and project-based-learning (PBL) projects, from basic electronics to analog, digital, PCB design, embedded systems, IoT, VLSI, FPGA, robotics, PLC, RF, power electronics and more.
 
@@ -19,7 +19,7 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 - [🧾 Calculators & Reference Tools](#calculators--reference-tools) (48)
 - [🗂️ PCB Community Projects & Free Assets](#pcb-community-projects--free-assets) (60)
 - [📺 YouTube, Blogs, Courses, Communities & AI-Built Tools](#youtube-blogs-courses-communities--ai-built-tools) (63)
-- [🆕 Latest Additions](#latest-additions) (430)
+- [🆕 Latest Additions](#latest-additions) (445)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -1235,6 +1235,21 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 | [RustSpice](https://github.com/lab-emi/RustSpice) | Apache-2.0 differentiable SPICE simulator in Rust with sparse solvers and adjoint sensitivity for analog sizing. | `analog` `simulator` `tool` `open-source` `added 2026-12-07` |
 | [Trying Circuit Design with xschem](https://zenn.dev/maehashi/articles/xschem-for-beginners-01) | Beginner-friendly walkthrough of schematic capture and simulation with the open-source xschem tool plus practical tips. | `analog` `blog` `open-source` `added 2026-12-07` |
 | [Ngspice User's Manual v47](https://ngspice.sourceforge.io/docs/ngspice-47-manual.pdf) | Complete reference manual for the open-source ngspice simulator covering analyses, models, XSPICE and KiCad/Xschem integration. | `analog` `simulator` `book` `open-source` `added 2026-12-07` |
+| [EDAcation: Hardware Synthesis Visualized](https://blog.yosyshq.com/p/edacation-hardware-synthesis-visualized/) | YosysHQ post introducing EDAcation, a VS Code extension that wraps the open FPGA toolchain and visualizes synthesis and place-and-route for students. | `fpga` `digital` `blog` `tool` `open-source` `added 2026-12-08` |
+| [RTL-to-GDSII Flow (open tools)](https://github.com/chipxpertofficial/rtl-to-gdsii-flow) | MIT-licensed walkthrough taking a small Verilog design through Yosys, OpenROAD/OpenLane and Sky130 to a KLayout GDS, with per-stage explainers. | `vlsi` `pbl-project` `open-source` `added 2026-12-08` |
+| [OpenROAD Flow Scripts Tutorial](https://openroad-flow-scripts.readthedocs.io/en/latest/tutorials/FlowTutorial.html) | Official step-by-step tutorial running the full RTL-to-GDS flow with ORFS, covering platform config, GUI use and per-stage commands. | `vlsi` `blog` `tool` `open-source` `added 2026-12-08` |
+| [Xeda](https://github.com/XedaHQ/xeda) | Python tool that drives simulation, synthesis and implementation across commercial and open-source EDA tools from one declarative design file. | `fpga` `vlsi` `tool` `open-source` `added 2026-12-08` |
+| [Open Silicon, Hands-On (series)](https://foropoulosnow.com/blog/posts/open-silicon-hands-on-part-1) | Multi-part hands-on blog series mapping the path from spec to gate-level netlist with open-source chip design tools, with honest limits stated. | `vlsi` `digital` `blog` `open-source` `added 2026-12-08` |
+| [RISC-V Mini-SoC End-to-End ASIC Implementation](https://github.com/FLASHICON/risc-v-mini-soc-end-to-end-asic-implementation) | MIT-licensed project covering SystemVerilog RTL, UVM verification, synthesis, STA, P&R, DRC/LVS and GDSII for a RISC-V mini-SoC. | `vlsi` `pbl-project` `open-source` `added 2026-12-08` |
+| [IVL_UVM](https://github.com/AsFigo/ivl_uvm) | UVM-style verification library and examples that run on the free Icarus Verilog simulator, including a full APB agent, scoreboard and test. | `digital` `vlsi` `tool` `open-source` `added 2026-12-08` |
+| [IVL_UVM: Complete APB Testbench on Icarus Verilog](https://blog.asfigo.com/2026/12/ivluvm-complete-apb-testbench-runs-on.html) | Walkthrough of a complete UVM-style APB testbench (agent, driver, monitor, scoreboard) running on open-source Icarus Verilog. | `digital` `blog` `open-source` `added 2026-12-08` |
+| [Introduction to Chip Design (DTU, open source)](https://github.com/os-chip-design/chip-design-intro) | DTU's open teaching material for a chip design course using only open-source tools, aimed at a real SkyWater 130 nm tapeout. | `vlsi` `course` `book` `open-source` `added 2026-12-08` |
+| [Introduction to Chip Design Using Open-Source Tools (PDF)](https://www.imm.dtu.dk/~masca/chip-design-book.pdf) | Freely available DTU booklet on digital chip design with open tools, from HDL to a taped-out SkyWater 130 nm design. | `vlsi` `book` `open-source` `added 2026-12-08` |
+| [Open-Source AMS Chip Tutorial (IHP SG13CMOS5L)](https://iic-jku.github.io/ihp-sg13cmos5l-ams-chip-template/) | JKU step-by-step tutorial for analog mixed-signal chip design on the open 130 nm IHP PDK with Xschem, Ngspice, KLayout, LibreLane and CACE. | `vlsi` `analog` `blog` `course` `open-source` `added 2026-12-08` |
+| [Topwrap](https://github.com/antmicro/topwrap) | Antmicro's open-source ASIC/FPGA design-entry tool that connects HDL modules into SoCs via YAML or a drag-and-drop GUI, with reusable component libraries. | `fpga` `vlsi` `tool` `open-source` `added 2026-12-08` |
+| [UNICAMP MO801: Verification & Toolchain (slides)](https://www.ic.unicamp.br/~rodolfo/Cursos/mo801/2026s2/slides/M01A06-verification-toolchain.pdf) | CC BY-SA lecture slides on the open flow Verilator, GTKWave, Yosys, nextpnr and openFPGALoader from SystemVerilog to a Tang Nano bitstream. | `fpga` `digital` `course` `open-source` `added 2026-12-08` |
+| [kimi-chip](https://github.com/physical-intuition/kimi-chip) | Open RTL and GDS of a small chip optimized with an AI agent loop on OpenROAD-flow-scripts and the Nangate45 teaching PDK. | `vlsi` `pbl-project` `open-source` `added 2026-12-08` |
+| [AI Agent Designs an INT4 Accelerator on Free Tiny Tapeout Flow](https://kaikimlabs.com/research/experiments/ai-agent-chip-design-on-free-tiny-tapeout-flow/) | Experiment where Claude Code drives Icarus, Verilator, Yosys, OpenSTA and LibreLane to build a 2-MAC INT4 accelerator for one Tiny Tapeout tile. | `vlsi` `ai-built-tool` `blog` `open-source` `added 2026-12-08` |
 
 <sub>[⬆ back to top](#contents)</sub>
 
@@ -1249,4 +1264,4 @@ Found a great free or open-source electronics resource? See [CONTRIBUTING.md](CO
 This list is released under CC0 1.0. Each linked resource keeps its own licence.
 
 
-<sub>Last generated 2026-12-07.</sub>
+<sub>Last generated 2026-12-08.</sub>
