@@ -1,6 +1,6 @@
 # Awesome Free Electronics ⚡
 
-![Resources](https://img.shields.io/badge/resources-1145-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
+![Resources](https://img.shields.io/badge/resources-1156-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
 
 A curated list of **free and open-source** electronics tools, simulators, calculators, blogs, YouTube channels, courses, free assets and project-based-learning (PBL) projects, from basic electronics to analog, digital, PCB design, embedded systems, IoT, VLSI, FPGA, robotics, PLC, RF, power electronics and more.
 
@@ -19,7 +19,7 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 - [🧾 Calculators & Reference Tools](#calculators--reference-tools) (48)
 - [🗂️ PCB Community Projects & Free Assets](#pcb-community-projects--free-assets) (60)
 - [📺 YouTube, Blogs, Courses, Communities & AI-Built Tools](#youtube-blogs-courses-communities--ai-built-tools) (63)
-- [🆕 Latest Additions](#latest-additions) (445)
+- [🆕 Latest Additions](#latest-additions) (456)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -1250,6 +1250,17 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 | [UNICAMP MO801: Verification & Toolchain (slides)](https://www.ic.unicamp.br/~rodolfo/Cursos/mo801/2026s2/slides/M01A06-verification-toolchain.pdf) | CC BY-SA lecture slides on the open flow Verilator, GTKWave, Yosys, nextpnr and openFPGALoader from SystemVerilog to a Tang Nano bitstream. | `fpga` `digital` `course` `open-source` `added 2026-12-08` |
 | [kimi-chip](https://github.com/physical-intuition/kimi-chip) | Open RTL and GDS of a small chip optimized with an AI agent loop on OpenROAD-flow-scripts and the Nangate45 teaching PDK. | `vlsi` `pbl-project` `open-source` `added 2026-12-08` |
 | [AI Agent Designs an INT4 Accelerator on Free Tiny Tapeout Flow](https://kaikimlabs.com/research/experiments/ai-agent-chip-design-on-free-tiny-tapeout-flow/) | Experiment where Claude Code drives Icarus, Verilator, Yosys, OpenSTA and LibreLane to build a 2-MAC INT4 accelerator for one Tiny Tapeout tile. | `vlsi` `ai-built-tool` `blog` `open-source` `added 2026-12-08` |
+| [Copperpour](https://github.com/Copperpour/Copperpour) | AGPL-3.0 KiCad 10 plugin (Rust) that lets Claude and other MCP assistants do schematic capture, routing, ERC/DRC and fab exports. | `pcb` `ai-built-tool` `open-source` `added 2026-12-09` |
+| [boulder-hardware-skills](https://github.com/gkochievi/boulder-hardware-skills) | MIT Claude plugin with 28 skills taking a hardware idea through spec, KiCad 10 board, checks, JLCPCB files, firmware and bring-up plan. | `pcb` `ai-built-tool` `open-source` `added 2026-12-09` |
+| [Lamina](https://github.com/meraworks/lamina) | MIT/Apache-2.0 PCB layout engine with an 84-tool MCP server, live 2D/3D viewer and autorouter for AI coding agents. | `pcb` `ai-built-tool` `open-source` `added 2026-12-09` |
+| [PCB Designer (fabmax)](https://github.com/fabmax/pcb-designer) | MIT Rust schematic and PCB editor with git-friendly JSON projects, MCP agent interface and an experimental WebGPU browser version. | `pcb` `tool` `open-source` `added 2026-12-09` |
+| [Boardwright](https://github.com/Pratham7767/Boardwright) | MIT KiCad plugin that guides Claude Code through eight gated stages from spec to factory files with ERC/DRC checks at each step. | `pcb` `ai-built-tool` `open-source` `added 2026-12-09` |
+| [Backplane](https://github.com/BackplaneWorks/Backplane) | MIT workspace where an agent edits KiCad and FreeCAD files while you follow along in live board, schematic and 3D viewers. | `pcb` `ai-built-tool` `open-source` `added 2026-12-09` |
+| [103 Open-Source KiCad Projects Worth Studying](https://pcborbit.com/blog/awesome-kicad-projects/) | Curated list of 103 KiCad reference designs with public repos across ESP32, FPGA, RF, robotics, keyboards and power. | `pcb` `open-hardware` `blog` `pbl-project` `added 2026-12-09` |
+| [OOMWOO PCB (open-source robot vacuum)](https://github.com/makerspet/oomwoo-pcb) | Apache-2.0 KiCad design files, spec and build notes for the main board of a DIY open-source robot vacuum. | `open-hardware` `pcb` `robotics` `pbl-project` `open-source` `added 2026-12-09` |
+| [Pico.Lab PCB design walkthrough (KiCad Rookie)](https://kicadrookie.blogspot.com/2026/11/picolab-closer-look-at-pcb-design-of.html) | Deep look at the PCB design of an open-source RP2350 web-GUI multitool combining several lab instruments on one board. | `pcb` `open-hardware` `blog` `added 2026-12-09` |
+| [Designing a Custom Line Follower Robot PCB](https://roborear.com/blogs/designing-a-custom-line-follower-robot-sensor-electronics-pcb) | Part-by-part walkthrough of a 24-sensor IR array and Arduino Nano mainboard schematic drawn in KiCad, with resistor values and pin map. | `pcb` `robotics` `blog` `pbl-project` `added 2026-12-09` |
+| [Tindie Blog: Open Hardware Files roundups](https://blog.tindie.com/2026/11/open-hardware-files-a-fuji75-keyboard-pcb-drum-machine-timing-and-more) | Recurring roundups of new open-hardware projects with editable KiCad schematic and PCB files and licenses reviewed. | `open-hardware` `pcb` `blog` `added 2026-12-09` |
 
 <sub>[⬆ back to top](#contents)</sub>
 
@@ -1264,4 +1275,4 @@ Found a great free or open-source electronics resource? See [CONTRIBUTING.md](CO
 This list is released under CC0 1.0. Each linked resource keeps its own licence.
 
 
-<sub>Last generated 2026-12-08.</sub>
+<sub>Last generated 2026-12-09.</sub>
