@@ -1,6 +1,6 @@
 # Awesome Free Electronics ⚡
 
-![Resources](https://img.shields.io/badge/resources-1156-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
+![Resources](https://img.shields.io/badge/resources-1164-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
 
 A curated list of **free and open-source** electronics tools, simulators, calculators, blogs, YouTube channels, courses, free assets and project-based-learning (PBL) projects, from basic electronics to analog, digital, PCB design, embedded systems, IoT, VLSI, FPGA, robotics, PLC, RF, power electronics and more.
 
@@ -19,7 +19,7 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 - [🧾 Calculators & Reference Tools](#calculators--reference-tools) (48)
 - [🗂️ PCB Community Projects & Free Assets](#pcb-community-projects--free-assets) (60)
 - [📺 YouTube, Blogs, Courses, Communities & AI-Built Tools](#youtube-blogs-courses-communities--ai-built-tools) (63)
-- [🆕 Latest Additions](#latest-additions) (456)
+- [🆕 Latest Additions](#latest-additions) (464)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -1261,6 +1261,14 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 | [Pico.Lab PCB design walkthrough (KiCad Rookie)](https://kicadrookie.blogspot.com/2026/11/picolab-closer-look-at-pcb-design-of.html) | Deep look at the PCB design of an open-source RP2350 web-GUI multitool combining several lab instruments on one board. | `pcb` `open-hardware` `blog` `added 2026-12-09` |
 | [Designing a Custom Line Follower Robot PCB](https://roborear.com/blogs/designing-a-custom-line-follower-robot-sensor-electronics-pcb) | Part-by-part walkthrough of a 24-sensor IR array and Arduino Nano mainboard schematic drawn in KiCad, with resistor values and pin map. | `pcb` `robotics` `blog` `pbl-project` `added 2026-12-09` |
 | [Tindie Blog: Open Hardware Files roundups](https://blog.tindie.com/2026/11/open-hardware-files-a-fuji75-keyboard-pcb-drum-machine-timing-and-more) | Recurring roundups of new open-hardware projects with editable KiCad schematic and PCB files and licenses reviewed. | `open-hardware` `pcb` `blog` `added 2026-12-09` |
+| [Zephyr Embedded Lab (ESP32-S3)](https://github.com/kiranj26/zephyr-embedded-lab) | Dockerised workbench for Shawn Hymel's 12-episode Zephyr course with per-episode lesson guides, starter apps and a Claude Code tutor setup. | `embedded` `course` `pbl-project` `open-source` `ai-built-tool` `added 2026-12-10` |
+| [IoT Learning Hub](https://github.com/shivangsaxena2211/IoT-Learning-Hub) | Interactive visual field guide to microcontrollers, sensors and power sources with connections, trade-offs and beginner project ideas. | `iot` `embedded` `tool` `open-source` `added 2026-12-10` |
+| [RisingEdge](https://risingedge.pro) | Browser-based hardware design curriculum with 100+ VHDL/SystemVerilog lessons running real Yosys, GHDL and Icarus with netlist and waveform viewers. | `digital` `fpga` `course` `tool` `added 2026-12-10` |
+| [AwesomeHardware Notes](https://awesome-embedded-learning-studio.github.io/Tutorial_AwesomeHardware/) | MIT-licensed hardware learning notes for embedded developers covering power conversion, analog/digital circuits, PCB basics and board debugging (Chinese). | `embedded` `basics` `power` `blog` `open-source` `added 2026-12-10` |
+| [Spotflow Firmware Observability Examples](https://github.com/spotflow-io/firmware-observability-examples) | Buildable MIT-licensed firmware examples for monitoring and diagnosing IoT devices, mostly Zephyr-based; the examples are free though the Spotflow platform they target is a service. | `embedded` `iot` `open-source` `pbl-project` `added 2026-12-10` |
+| [Embedded Artistry Embedded Resources](https://github.com/embeddedartistry/embedded-resources) | Curated list of books, articles, tools and references for embedded systems development. | `embedded` `community` `open-source` `added 2026-12-10` |
+| [The Embedded Rust Book](https://github.com/rust-embedded/book) | Official introduction to using Rust on bare-metal microcontrollers, from toolchain setup to peripherals and interrupts. | `embedded` `book` `open-source` `added 2026-12-10` |
+| [Eclipse Paho Embedded C MQTT Client](https://github.com/eclipse-paho/paho.mqtt.embedded-c) | Lightweight MQTT client library in C for microcontrollers and RTOS targets. | `iot` `embedded` `open-source` `tool` `added 2026-12-10` |
 
 <sub>[⬆ back to top](#contents)</sub>
 
@@ -1275,4 +1283,4 @@ Found a great free or open-source electronics resource? See [CONTRIBUTING.md](CO
 This list is released under CC0 1.0. Each linked resource keeps its own licence.
 
 
-<sub>Last generated 2026-12-09.</sub>
+<sub>Last generated 2026-12-10.</sub>
