@@ -1,6 +1,6 @@
 # Awesome Free Electronics ⚡
 
-![Resources](https://img.shields.io/badge/resources-1164-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
+![Resources](https://img.shields.io/badge/resources-1181-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
 
 A curated list of **free and open-source** electronics tools, simulators, calculators, blogs, YouTube channels, courses, free assets and project-based-learning (PBL) projects, from basic electronics to analog, digital, PCB design, embedded systems, IoT, VLSI, FPGA, robotics, PLC, RF, power electronics and more.
 
@@ -19,7 +19,7 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 - [🧾 Calculators & Reference Tools](#calculators--reference-tools) (48)
 - [🗂️ PCB Community Projects & Free Assets](#pcb-community-projects--free-assets) (60)
 - [📺 YouTube, Blogs, Courses, Communities & AI-Built Tools](#youtube-blogs-courses-communities--ai-built-tools) (63)
-- [🆕 Latest Additions](#latest-additions) (464)
+- [🆕 Latest Additions](#latest-additions) (481)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -1269,6 +1269,23 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 | [Embedded Artistry Embedded Resources](https://github.com/embeddedartistry/embedded-resources) | Curated list of books, articles, tools and references for embedded systems development. | `embedded` `community` `open-source` `added 2026-12-10` |
 | [The Embedded Rust Book](https://github.com/rust-embedded/book) | Official introduction to using Rust on bare-metal microcontrollers, from toolchain setup to peripherals and interrupts. | `embedded` `book` `open-source` `added 2026-12-10` |
 | [Eclipse Paho Embedded C MQTT Client](https://github.com/eclipse-paho/paho.mqtt.embedded-c) | Lightweight MQTT client library in C for microcontrollers and RTOS targets. | `iot` `embedded` `open-source` `tool` `added 2026-12-10` |
+| [RoboAtlas](https://naufaldo.github.io/RoboAtlas/) | Open-source interactive robotics lab with guided paths from vectors and SE(2) transforms to SLAM, running 60 FPS in-browser simulators. | `robotics` `pbl-project` `open-source` `ai-built-tool` `added 2026-12-11` |
+| [zero2robot Playground](https://play.zero2robot.com/) | Browser playground running MuJoCo WebAssembly sims and ONNX robot policies, companion to a free from-scratch embodied-AI course. | `robotics` `simulator` `course` `open-source` `added 2026-12-11` |
+| [zero2robot](https://github.com/kaushikb11/zero2robot) | Free from-scratch embodied AI course with code that runs on a free Colab GPU or a CPU laptop. | `robotics` `course` `open-source` `added 2026-12-11` |
+| [Drone Sim Platform](https://github.com/ammar-iitm/drone-sim-platform) | MIT-licensed browser 3D drone and swarm threat training simulator with scoring dashboard, runs offline (live on vercel.app). | `drones` `simulator` `open-source` `ai-built-tool` `added 2026-12-11` |
+| [BitsWorkbench](https://bitsworkbench.org) | Free open-source blocks and Python workbench with a 3D simulator for CodeBot, CodeX and CodeAIR drone, runs in the browser. | `robotics` `drones` `simulator` `open-source` `added 2026-12-11` |
+| [Aerial Autonomy Stack](https://github.com/JacopoPan/aerial-autonomy-stack) | Open harness to simulate and deploy PX4, ArduPilot and Betaflight multi-drone setups with ROS2, YOLO and LiDAR odometry. | `drones` `open-source` `tool` `added 2026-12-11` |
+| [RoboLab](https://github.com/NVlabs/RoboLab) | Isaac Lab based benchmark with 100+ manipulation tasks for evaluating robot policies reproducibly. | `robotics` `open-source` `tool` `added 2026-12-11` |
+| [Kinex](https://github.com/stacx-lab/kinex) | Apache-2.0 robotics harness that lets coding agents drive simulated and real robots. | `robotics` `open-source` `tool` `added 2026-12-11` |
+| [LadderLab](https://mohammadrezaconstructor.github.io/ladderlab/) | Browser PLC simulator for ladder and Structured Text with scan-cycle debugger, animated machines and 38 self-checking lessons. | `plc` `simulator` `course` `open-source` `ai-built-tool` `added 2026-12-11` |
+| [Relay and Ladder Logic Simulator](https://geekychris.github.io/tools/ladder-logic/) | Draw ladder logic, watch live power flow, and convert to relay schematics, Structured Text or Instruction List in the browser. | `plc` `simulator` `tool` `free (proprietary)` `added 2026-12-11` |
+| [NiRuLogic](https://github.com/NiRuLabs/NiRuLogic) | AGPL browser ladder-logic editor and simulator that compiles and flashes programs to Arduino, with live power flow on hardware. | `plc` `embedded` `open-source` `tool` `added 2026-12-11` |
+| [FactoryForge](https://github.com/malgaroshy-maker/factoryforge) | MIT 3D Godot factory simulator driven by ladder or SCL from OpenPLC, TIA Portal, Node-RED or Ignition. | `plc` `simulator` `open-source` `added 2026-12-11` |
+| [Open Industry Project Editor](https://openindustryproject.org/app/) | Browser editor for building 3D conveyor lines and programming them in built-in IEC 61131-3 ladder or Structured Text. | `plc` `simulator` `open-source` `tool` `added 2026-12-11` |
+| [ACC PLC Simulator](https://accautomation.ca/simulator/) | Free browser ladder-logic editor and PLC scan engine, no login or install needed. | `plc` `simulator` `tool` `free (proprietary)` `added 2026-12-11` |
+| [Omega Lab](https://github.com/FKELADA/Omega-Lab) | Interactive bilingual course from RLC circuits to grid stability with 67 lessons and a nodal EMT circuit bench. | `power` `course` `simulator` `open-source` `ai-built-tool` `added 2026-12-11` |
+| [PESLite](https://github.com/lonaparte/PESLite) | Lightweight multirate Python power-electronics simulator for converters and grid-connected systems. | `power` `simulator` `open-source` `tool` `added 2026-12-11` |
+| [PVVerdict](https://github.com/duckycoding-dev/pvverdict) | Local-first browser tool estimating rooftop PV production, savings and payback with optional battery using PVGIS data. | `solar` `calculator` `open-source` `tool` `added 2026-12-11` |
 
 <sub>[⬆ back to top](#contents)</sub>
 
@@ -1283,4 +1300,4 @@ Found a great free or open-source electronics resource? See [CONTRIBUTING.md](CO
 This list is released under CC0 1.0. Each linked resource keeps its own licence.
 
 
-<sub>Last generated 2026-12-10.</sub>
+<sub>Last generated 2026-12-11.</sub>
