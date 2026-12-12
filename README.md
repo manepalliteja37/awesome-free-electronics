@@ -1,6 +1,6 @@
 # Awesome Free Electronics ⚡
 
-![Resources](https://img.shields.io/badge/resources-1181-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
+![Resources](https://img.shields.io/badge/resources-1197-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
 
 A curated list of **free and open-source** electronics tools, simulators, calculators, blogs, YouTube channels, courses, free assets and project-based-learning (PBL) projects, from basic electronics to analog, digital, PCB design, embedded systems, IoT, VLSI, FPGA, robotics, PLC, RF, power electronics and more.
 
@@ -19,7 +19,7 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 - [🧾 Calculators & Reference Tools](#calculators--reference-tools) (48)
 - [🗂️ PCB Community Projects & Free Assets](#pcb-community-projects--free-assets) (60)
 - [📺 YouTube, Blogs, Courses, Communities & AI-Built Tools](#youtube-blogs-courses-communities--ai-built-tools) (63)
-- [🆕 Latest Additions](#latest-additions) (481)
+- [🆕 Latest Additions](#latest-additions) (497)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -1286,6 +1286,22 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 | [Omega Lab](https://github.com/FKELADA/Omega-Lab) | Interactive bilingual course from RLC circuits to grid stability with 67 lessons and a nodal EMT circuit bench. | `power` `course` `simulator` `open-source` `ai-built-tool` `added 2026-12-11` |
 | [PESLite](https://github.com/lonaparte/PESLite) | Lightweight multirate Python power-electronics simulator for converters and grid-connected systems. | `power` `simulator` `open-source` `tool` `added 2026-12-11` |
 | [PVVerdict](https://github.com/duckycoding-dev/pvverdict) | Local-first browser tool estimating rooftop PV production, savings and payback with optional battery using PVGIS data. | `solar` `calculator` `open-source` `tool` `added 2026-12-11` |
+| [AntennaSim](https://github.com/EA1FUO/AntennaSim) | Browser antenna simulator on a NEC2 engine (WebAssembly build available) with 17 templates, 3D patterns, SWR and Smith chart. | `rf` `simulator` `open-source` `tool` `added 2026-12-12` |
+| [octave-rf](https://github.com/Sparamix/octave-rf) | BSD-licensed S-parameter and network utilities for GNU Octave, including IEEE P370 de-embedding. | `rf` `open-source` `tool` `added 2026-12-12` |
+| [simpleEMS](https://github.com/MohamoudAli12/simpleEMS) | Python wrapper over openEMS that derives dimensions, meshes and simulates antennas, filters and couplers from a target frequency. | `rf` `simulator` `open-source` `tool` `added 2026-12-12` |
+| [Visual RF Calculators](https://github.com/benjhardy/em-visual-calculators) | Single-file HTML RF calculators (microstrip live field solve, waveguide modes, link budget) that draw the physics beside the result. | `rf` `calculator` `open-source` `tool` `added 2026-12-12` |
+| [FSPL and Link Budget Calculator](https://github.com/xiaokeni2/free-space-path-loss-calculator) | Dependency-free browser calculator for free-space path loss and quick RF link budget. | `rf` `calculator` `open-source` `tool` `added 2026-12-12` |
+| [Link Budget Calculator (Win32)](https://github.com/galenthas/link-budget-calculator) | Native Windows app for RF and satellite link budgets with ITU-R atmospheric models and PDF reports. | `rf` `calculator` `open-source` `tool` `added 2026-12-12` |
+| [Fresnel Zone Calculator for LoRa](https://github.com/kolargol/fresnel-zone-calculator-lora) | Map-based Fresnel clearance and link budget tool for 868 MHz LoRa using terrain and building data. | `rf` `calculator` `open-source` `tool` `added 2026-12-12` |
+| [NN Antenna Manager](https://github.com/NozomiNetworks/NN-antenna-manager) | Open hardware and ESP32 firmware for an 8-way SP8T antenna selector for SDR cards, with BLE, USB and WiFi control. | `rf` `sdr` `open-source` `pbl-project` `added 2026-12-12` |
+| [RF Machine Learning Signal Processing Labs](https://github.com/Dollarhyde/radio-frequency-machine-learning) | Nine MIT-licensed Jupyter labs from RF basics to over-the-air signal classification with GNU Radio and TorchSig. | `rf` `sdr` `dsp` `course` `open-source` `added 2026-12-12` |
+| [SDR Learning Pack](https://github.com/ghostbyte-org/sdr-learning-pack) | Offline-first SDR and RF fundamentals labs using recorded signals and GNU Radio flowgraphs, no hardware needed. | `sdr` `course` `open-source` `added 2026-12-12` |
+| [Sionna](https://github.com/NVlabs/sionna) | GPU-accelerated open-source library for link-level and ray-traced wireless and 6G physical layer simulation. | `rf` `simulator` `open-source` `tool` `added 2026-12-12` |
+| [TorchSig](https://github.com/TorchDSP/torchsig) | PyTorch toolkit for generating synthetic RF datasets and training signal classifiers. | `sdr` `dsp` `open-source` `tool` `added 2026-12-12` |
+| [Open5GS](https://github.com/open5gs/open5gs) | Open-source 5G core and EPC implementation for building private cellular test networks with SDRs. | `rf` `open-source` `tool` `added 2026-12-12` |
+| [OpenMVIS](https://github.com/openmvis/openmvis) | Python toolbox for camera and camera-IMU calibration across multi-camera, multi-IMU rigs. | `sensors` `open-source` `tool` `added 2026-12-12` |
+| [b-parasite](https://github.com/rbaron/b-parasite) | Open hardware BLE soil moisture and climate sensor with firmware and calibration samples. | `sensors` `open-source` `pbl-project` `added 2026-12-12` |
+| [libiio](https://github.com/analogdevicesinc/libiio) | Cross-platform library for Linux IIO devices (ADCs, IMUs, RF transceivers) locally or over USB and network. | `sensors` `open-source` `tool` `added 2026-12-12` |
 
 <sub>[⬆ back to top](#contents)</sub>
 
@@ -1300,4 +1316,4 @@ Found a great free or open-source electronics resource? See [CONTRIBUTING.md](CO
 This list is released under CC0 1.0. Each linked resource keeps its own licence.
 
 
-<sub>Last generated 2026-12-11.</sub>
+<sub>Last generated 2026-12-12.</sub>
