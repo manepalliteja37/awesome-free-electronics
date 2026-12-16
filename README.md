@@ -1,6 +1,6 @@
 # Awesome Free Electronics ⚡
 
-![Resources](https://img.shields.io/badge/resources-1233-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
+![Resources](https://img.shields.io/badge/resources-1244-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
 
 A curated list of **free and open-source** electronics tools, simulators, calculators, blogs, YouTube channels, courses, free assets and project-based-learning (PBL) projects, from basic electronics to analog, digital, PCB design, embedded systems, IoT, VLSI, FPGA, robotics, PLC, RF, power electronics and more.
 
@@ -19,7 +19,7 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 - [🧾 Calculators & Reference Tools](#calculators--reference-tools) (48)
 - [🗂️ PCB Community Projects & Free Assets](#pcb-community-projects--free-assets) (60)
 - [📺 YouTube, Blogs, Courses, Communities & AI-Built Tools](#youtube-blogs-courses-communities--ai-built-tools) (63)
-- [🆕 Latest Additions](#latest-additions) (532)
+- [🆕 Latest Additions](#latest-additions) (543)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -1338,6 +1338,17 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 | [sv-tests](https://github.com/chipsalliance/sv-tests) | ISC-licensed SystemVerilog compliance test suite and dashboard comparing open-source and commercial tool support. | `digital` `vlsi` `tool` `open-source` `added 2026-12-15` |
 | [VeriTrace](https://github.com/C0SM1N23/VeriTrace) | MIT RTL verification hub that traces why a signal has its value by correlating a SystemVerilog dependency graph with a simulation trace. | `digital` `vlsi` `tool` `open-source` `added 2026-12-15` |
 | [IHP SG13G2 AMS Chip Tutorial (JKU)](https://iic-jku.github.io/ihp-sg13g2-ams-chip-template/) | Step-by-step tutorial for open-source analog/mixed-signal chip design on the IHP 130nm open PDK using Icarus, cocotb, Yosys, OpenROAD and LibreLane. | `vlsi` `analog` `course` `open-source` `added 2026-12-15` |
+| [Electronics from Scratch (ihor.sh)](https://ihor.sh/learn/) | Free interactive electronics course with a live circuit simulator, oscilloscope lab and seven build-it chapters from 555 blinker to ESP32 weather display. | `basics` `analog` `course` `ai-built-tool` `pbl-project` `added 2026-12-16` |
+| [ihor.sh Circuit Lab](https://ihor.sh/learn/lab.html) | Free in-browser circuit lab with batteries, MOSFETs, op-amps, 555 timers, logic gates and a 4-channel oscilloscope. | `basics` `simulator` `tool` `added 2026-12-16` |
+| [CircuitPilot](https://github.com/Abdelhayali/CircuitPilot) | Open-source AI-assisted schematic and PCB editor with routing, fabrication exports and 3D enclosures, working with Claude or local models. | `pcb` `tool` `open-source` `ai-built-tool` `added 2026-12-16` |
+| [Electronics_AI](https://github.com/M-R-Abedini/Electronics_AI) | MIT-licensed MCP gateway giving Claude Code deterministic KiCad 10 placement and routing, EMC/SI lint and SPICE tools. | `pcb` `tool` `open-source` `ai-built-tool` `added 2026-12-16` |
+| [pcb-corpus](https://github.com/punkfab/pcb-corpus) | Benchmark set of 235 real KiCad boards from 170 open-hardware repos, each with an unrouted copy for testing placement and routing. | `pcb` `open-source` `tool` `added 2026-12-16` |
+| [CircuitBench](https://github.com/GreenShoeGarage/CircuitBench) | GPL-3 self-hosted local-first browser workbench for schematic capture, two-layer PCB layout, routing and fab export. | `pcb` `tool` `open-source` `added 2026-12-16` |
+| [PCBCraft](https://pcbcraft.net/) | MIT/Apache-2.0 open-source app for schematic, layout, libraries and manufacturing files, with a try-in-browser demo. | `pcb` `tool` `open-source` `added 2026-12-16` |
+| [ANAVI Flex HAT](https://github.com/AnaviTechnology/anavi-flex) | Open-source hardware Raspberry Pi HAT with full KiCad design files, a good accessible board to open and study. | `pcb` `open hardware` `open-source` `added 2026-12-16` |
+| [eCAD-Hardware-Products (open board catalogue)](https://github.com/embeddedos-org/eCAD-Hardware-Products) | Catalogue of 336 development-board records with 4,000+ openly licensed CAD files mirrored and license-checked. | `pcb` `open hardware` `community` `open-source` `added 2026-12-16` |
+| [CERN KiCad Libraries Web Viewer](https://circuitrodev.github.io/cern-kicad-libs/) | Searchable SVG preview site for CERN's open CERN-OHL-P KiCad symbols and footprints, so you can browse before installing. | `pcb` `tool` `open-source` `added 2026-12-16` |
+| [LibrePCB 2.0.0 Release Notes](https://librepcb.org/blog/2026-01-28_release_2.0.0/) | Announcement of LibrePCB 2.0 with its completely new UI after ten months of work. | `pcb` `blog` `open-source` `added 2026-12-16` |
 
 <sub>[⬆ back to top](#contents)</sub>
 
@@ -1352,4 +1363,4 @@ Found a great free or open-source electronics resource? See [CONTRIBUTING.md](CO
 This list is released under CC0 1.0. Each linked resource keeps its own licence.
 
 
-<sub>Last generated 2026-12-15.</sub>
+<sub>Last generated 2026-12-16.</sub>
