@@ -1,6 +1,6 @@
 # Awesome Free Electronics ⚡
 
-![Resources](https://img.shields.io/badge/resources-1289-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
+![Resources](https://img.shields.io/badge/resources-1290-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
 
 A curated list of **free and open-source** electronics tools, simulators, calculators, blogs, YouTube channels, courses, free assets and project-based-learning (PBL) projects, from basic electronics to analog, digital, PCB design, embedded systems, IoT, VLSI, FPGA, robotics, PLC, RF, power electronics and more.
 
@@ -8,7 +8,7 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 
 ## Contents
 
-- [🔌 Basics & Analog Electronics](#basics--analog-electronics) (70)
+- [🔌 Basics & Analog Electronics](#basics--analog-electronics) (71)
 - [🧮 Digital Electronics, FPGA & VLSI](#digital-electronics-fpga--vlsi) (69)
 - [🟩 PCB Design](#pcb-design) (55)
 - [📟 Embedded Systems & IoT](#embedded-systems--iot) (80)
@@ -98,6 +98,7 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 | [ajaymnk/open-electronics](https://github.com/ajaymnk/open-electronics) | Curated list of books, communities, software, courses and websites for electronics enthusiasts. | `awesome-list` `basics` `github` |
 | [victorbouvet/Roadmap](https://github.com/victorbouvet/Roadmap) | An electronics engineering student's resource roadmap with focus on analog design, semiconductors and RF. | `awesome-list` `analog` `github` |
 | [Reddit – Best resources to learn analog electronics](https://www.reddit.com/r/ElectroBOOM/comments/1rey6zq/best_resources_to_learn_analog_electronics) | Community thread recommending EEVblog, FesZ, electronics-tutorials.ws and other free analog learning resources. | `community` `reddit` `analog` `free` |
+| [Three Votes at the Workbench](https://github.com/blackravenai/circuit-quest-breadboard-lab) | Three offline puzzles ask learners to predict a meter beep, trace a path through two resistors and read resistor color bands. | `basics` `tutorial` `breadboard` `browser` `free (proprietary)` |
 
 <sub>[⬆ back to top](#contents)</sub>
 
