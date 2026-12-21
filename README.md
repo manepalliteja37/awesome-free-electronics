@@ -1,6 +1,6 @@
 # Awesome Free Electronics ⚡
 
-![Resources](https://img.shields.io/badge/resources-1289-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
+![Resources](https://img.shields.io/badge/resources-1300-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
 
 A curated list of **free and open-source** electronics tools, simulators, calculators, blogs, YouTube channels, courses, free assets and project-based-learning (PBL) projects, from basic electronics to analog, digital, PCB design, embedded systems, IoT, VLSI, FPGA, robotics, PLC, RF, power electronics and more.
 
@@ -19,7 +19,7 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 - [🧾 Calculators & Reference Tools](#calculators--reference-tools) (48)
 - [🗂️ PCB Community Projects & Free Assets](#pcb-community-projects--free-assets) (60)
 - [📺 YouTube, Blogs, Courses, Communities & AI-Built Tools](#youtube-blogs-courses-communities--ai-built-tools) (63)
-- [🆕 Latest Additions](#latest-additions) (589)
+- [🆕 Latest Additions](#latest-additions) (600)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -1394,6 +1394,17 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 | [Litz](https://github.com/Litz-Sim/litz) | Apache-2.0 Rust/WASM simulator co-running firmware with an MNA analog solver and waveform assertions for CI. | `embedded` `analog` `simulator` `open-source` `added 2026-12-20` |
 | [Tartelette](https://pferreir.github.io/tartelette/) | GPL-3.0 browser RP2040 emulator with breakout-board simulation for developing and testing firmware. | `embedded` `simulator` `open-source` `added 2026-12-20` |
 | [SirBoard](https://github.com/vul-os/sirboard) | Collection of 107 open-source PCB designs including SMD adapters, ATtiny/ESP32 dev boards and I2C sensor boards. | `pcb` `open hardware` `open-source` `added 2026-12-20` |
+| [CircuitSetu](https://github.com/r17e8h/CircuitSetu) | GPL-3.0 browser circuit simulator with a C++ WebAssembly engine that runs privately and in real time. | `basics` `analog` `simulator` `open-source` `added 2026-12-21` |
+| [Glidepath Op-Amps & Amplifiers Lab](https://glidepathscience.org/simulations/op-amps-amplifiers) | CC BY-NC-SA op-amp bench with a two-channel scope, frequency sweeps and slew-rate and gain-bandwidth limits, downloadable for offline use. | `analog` `simulator` `course` `free (CC BY-NC-SA)` `added 2026-12-21` |
+| [Kenneth Kuhn Op-Amp and Analog Notes (EE431)](https://kennethkuhn.com/students/ee431/ee431.html) | Free in-depth articles on op-amp analysis, DC error, single-supply circuits and frequency response, with an op-amp calculator spreadsheet. | `analog` `blog` `book` `free (proprietary)` `added 2026-12-21` |
+| [CircuitsPlay](https://circuitsplay.com/) | 79 free hands-on lessons on a 3D browser workbench, from Ohm's law to op-amps, the 555 timer and logic. | `basics` `analog` `course` `simulator` `free (proprietary)` `added 2026-12-21` |
+| [Breadboard Simulator](https://breadboardsimulator.com/) | Free 3D breadboard simulator with 500+ parts and 145 checked lessons from a first LED to microcontrollers and FPGAs. | `basics` `simulator` `course` `free (proprietary)` `added 2026-12-21` |
+| [Active Filter Designer](https://geekychris.github.io/tools/active-filter) | Designs Butterworth, Bessel and Chebyshev Sallen-Key or MFB filters with standard values, Bode plots, tolerance spread and a SPICE netlist. | `analog` `calculator` `tool` `free (proprietary)` `added 2026-12-21` |
+| [Op-Amps in the Real World](https://geekychris.github.io/tools/opamp-real) | Sixteen real op-amps with datasheet specs and calculators for bandwidth, slew-rate, offset, noise and phase margin. | `analog` `calculator` `tool` `free (proprietary)` `added 2026-12-21` |
+| [Transistor Amplifier Designer](https://geekychris.github.io/tools/amplifier-designer) | Sizes BJT and MOSFET amplifier stages, rounds to E12/E24 and cross-checks the design with a built-in circuit simulation. | `analog` `calculator` `tool` `free (proprietary)` `added 2026-12-21` |
+| [Circuits 1 Interactive Textbook](https://dmccreary.github.io/circuits) | Open interactive college textbook on analog circuits and signal analysis with browser MicroSims, built around audio systems. | `basics` `analog` `book` `course` `open-source` `added 2026-12-21` |
+| [DC Circuits (Open Textbook Library)](https://open.umn.edu/opentextbooks/textbooks/dc-circuits) | Free CC BY-NC-SA PDF textbook covering Ohm's law, KVL/KCL, series-parallel networks and DC circuit analysis. | `basics` `book` `free (CC BY-NC-SA)` `added 2026-12-21` |
+| [Les premiers pas en électronique (FR)](https://www.labri.fr/perso/boussica/archives/cours/option_maker/cours_elec.pdf) | Maker-oriented French beginner electronics course PDF with companion source code, CC BY-NC-SA 4.0. | `basics` `book` `course` `free (CC BY-NC-SA)` `added 2026-12-21` |
 
 <sub>[⬆ back to top](#contents)</sub>
 
@@ -1408,4 +1419,4 @@ Found a great free or open-source electronics resource? See [CONTRIBUTING.md](CO
 This list is released under CC0 1.0. Each linked resource keeps its own licence.
 
 
-<sub>Last generated 2026-12-20.</sub>
+<sub>Last generated 2026-12-21.</sub>
