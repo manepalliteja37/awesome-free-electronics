@@ -1,6 +1,6 @@
 # Awesome Free Electronics ⚡
 
-![Resources](https://img.shields.io/badge/resources-1300-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
+![Resources](https://img.shields.io/badge/resources-1315-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
 
 A curated list of **free and open-source** electronics tools, simulators, calculators, blogs, YouTube channels, courses, free assets and project-based-learning (PBL) projects, from basic electronics to analog, digital, PCB design, embedded systems, IoT, VLSI, FPGA, robotics, PLC, RF, power electronics and more.
 
@@ -19,7 +19,7 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 - [🧾 Calculators & Reference Tools](#calculators--reference-tools) (48)
 - [🗂️ PCB Community Projects & Free Assets](#pcb-community-projects--free-assets) (60)
 - [📺 YouTube, Blogs, Courses, Communities & AI-Built Tools](#youtube-blogs-courses-communities--ai-built-tools) (63)
-- [🆕 Latest Additions](#latest-additions) (600)
+- [🆕 Latest Additions](#latest-additions) (615)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -1405,6 +1405,21 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 | [Circuits 1 Interactive Textbook](https://dmccreary.github.io/circuits) | Open interactive college textbook on analog circuits and signal analysis with browser MicroSims, built around audio systems. | `basics` `analog` `book` `course` `open-source` `added 2026-12-21` |
 | [DC Circuits (Open Textbook Library)](https://open.umn.edu/opentextbooks/textbooks/dc-circuits) | Free CC BY-NC-SA PDF textbook covering Ohm's law, KVL/KCL, series-parallel networks and DC circuit analysis. | `basics` `book` `free (CC BY-NC-SA)` `added 2026-12-21` |
 | [Les premiers pas en électronique (FR)](https://www.labri.fr/perso/boussica/archives/cours/option_maker/cours_elec.pdf) | Maker-oriented French beginner electronics course PDF with companion source code, CC BY-NC-SA 4.0. | `basics` `book` `course` `free (CC BY-NC-SA)` `added 2026-12-21` |
+| [FPGA Playground (in-browser open toolchain)](https://geekychris.github.io/tools/fpga/) | Write Verilog and run Icarus, Yosys and nextpnr as WebAssembly in the browser to build bitstreams for iCE40, ECP5, Gowin and more, with 44 examples. | `digital` `fpga` `tool` `simulator` `ai-built-tool` `open-source` `added 2026-12-22` |
+| [OpenVLSI](https://openvlsi.org/) | Free open-source IC design environment covering schematic capture, layout, simulation and physical design for Windows, Linux and macOS. | `vlsi` `tool` `open-source` `added 2026-12-22` |
+| [OpenSilicon Lab](https://naveen2u4-code.github.io/OpenSilicon-Lab/index.html) | Free learn-by-simulating course with 53 modules across digital VLSI, FPGA and analog VLSI, with labs on open-source EDA tools and open PDKs. | `vlsi` `digital` `fpga` `course` `open-source` `added 2026-12-22` |
+| [Open Logix](https://www.openlogix.org/) | MIT/Apache-licensed FPGA design tools with the open-source toolchain built in, taking a design to a running board on macOS, Windows and Linux. | `fpga` `tool` `open-source` `added 2026-12-22` |
+| [tiny-gpu](https://github.com/adam-maj/tiny-gpu) | Minimal GPU in about 15 Verilog files with a walkthrough of cores, warps, memory controllers and matrix-add kernels. | `digital` `vlsi` `pbl-project` `open-source` `added 2026-12-22` |
+| [MAVILERA Microprocessor Architecture Lab](https://sajidlab.org/mavilera) | Browser simulators for RISC-V pipelines, a SIMT GPU and the Hazard3 core running from its own RTL, with no account needed. | `digital` `simulator` `course` `open-source` `added 2026-12-22` |
+| [Clockyard](https://github.com/josep-audenis/clockyard) | Browser digital logic sandbox with a Rust/WASM engine, from gates to registers to a programmable 8-bit CPU, MIT/Apache licensed. | `digital` `simulator` `open-source` `added 2026-12-22` |
+| [learn_cocotb](https://github.com/universal-verification-methodology/learn_cocotb) | Open learning path for cocotb Python verification with browser labs, covering triggers, DUT handles and self-checking testbenches. | `digital` `vlsi` `course` `open-source` `added 2026-12-22` |
+| [FVM: Formal Verification Methodology for VHDL](https://fvm.us.es/) | First open-source general-purpose formal verification methodology for VHDL, with a ten-step flow, helper tool and documented examples. | `digital` `fpga` `vlsi` `tool` `open-source` `added 2026-12-22` |
+| [ZipCPU Verilog, Formal and Verilator Tutorial](https://zipcpu.com/tutorial/) | Ten-lesson free tutorial teaching Verilog together with simulation, formal verification and Verilator from the start. | `digital` `fpga` `blog` `course` `added 2026-12-22` |
+| [HART-1 (UofT ASIC)](https://uoftasic.com/projects/hart-1/) | Open crowd-sourced RISC-V microcontroller project on SKY130 with cocotb, UVM and formal tests you can contribute peripherals to. | `vlsi` `digital` `pbl-project` `open-source` `added 2026-12-22` |
+| [CHIPS Alliance SV Tools](https://github.com/chipsalliance/sv-tools) | Umbrella project for open SystemVerilog/UVM tooling including Verible, Synlig, sv-tests and RISCV-DV. | `vlsi` `digital` `tool` `open-source` `added 2026-12-22` |
+| [Formal Verification with SymbiYosys and Yices2](https://mummanajagadeesh.github.io/blogs/formal-verif/) | Practical blog walkthrough of proving RTL assertions with SymbiYosys, from properties to counterexample traces. | `digital` `vlsi` `blog` `added 2026-12-22` |
+| [WTFpga Workshop](https://github.com/esden/WTFpga) | Hands-on beginner FPGA workshop using the open-source iCE40 toolchain and a small dev board. | `fpga` `digital` `course` `pbl-project` `open-source` `added 2026-12-22` |
+| [riscv-formal](https://github.com/YosysHQ/riscv-formal) | Open formal verification framework that checks RISC-V processor cores against the ISA specification. | `digital` `vlsi` `tool` `open-source` `added 2026-12-22` |
 
 <sub>[⬆ back to top](#contents)</sub>
 
@@ -1419,4 +1434,4 @@ Found a great free or open-source electronics resource? See [CONTRIBUTING.md](CO
 This list is released under CC0 1.0. Each linked resource keeps its own licence.
 
 
-<sub>Last generated 2026-12-21.</sub>
+<sub>Last generated 2026-12-22.</sub>
