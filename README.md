@@ -1,6 +1,6 @@
 # Awesome Free Electronics ⚡
 
-![Resources](https://img.shields.io/badge/resources-1315-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
+![Resources](https://img.shields.io/badge/resources-1325-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
 
 A curated list of **free and open-source** electronics tools, simulators, calculators, blogs, YouTube channels, courses, free assets and project-based-learning (PBL) projects, from basic electronics to analog, digital, PCB design, embedded systems, IoT, VLSI, FPGA, robotics, PLC, RF, power electronics and more.
 
@@ -19,7 +19,7 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 - [🧾 Calculators & Reference Tools](#calculators--reference-tools) (48)
 - [🗂️ PCB Community Projects & Free Assets](#pcb-community-projects--free-assets) (60)
 - [📺 YouTube, Blogs, Courses, Communities & AI-Built Tools](#youtube-blogs-courses-communities--ai-built-tools) (63)
-- [🆕 Latest Additions](#latest-additions) (615)
+- [🆕 Latest Additions](#latest-additions) (625)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -1420,6 +1420,16 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 | [Formal Verification with SymbiYosys and Yices2](https://mummanajagadeesh.github.io/blogs/formal-verif/) | Practical blog walkthrough of proving RTL assertions with SymbiYosys, from properties to counterexample traces. | `digital` `vlsi` `blog` `added 2026-12-22` |
 | [WTFpga Workshop](https://github.com/esden/WTFpga) | Hands-on beginner FPGA workshop using the open-source iCE40 toolchain and a small dev board. | `fpga` `digital` `course` `pbl-project` `open-source` `added 2026-12-22` |
 | [riscv-formal](https://github.com/YosysHQ/riscv-formal) | Open formal verification framework that checks RISC-V processor cores against the ISA specification. | `digital` `vlsi` `tool` `open-source` `added 2026-12-22` |
+| [Kelvin](https://github.com/hridaya423/kelvin) | Free GPL Rust PCB editor that opens and saves KiCad 10 projects, with SPICE simulation, interactive routing and an MCP server for AI agents. | `pcb` `tool` `open-source` `added 2026-12-23` |
+| [sculta-pcb](https://github.com/ldyz/sculta-pcb) | MIT-licensed pure-Rust schematic and PCB tool with ERC/DRC, autorouting, Gerber export and an MCP server for AI agents. | `pcb` `tool` `open-source` `ai-built-tool` `added 2026-12-23` |
+| [Viaduct](https://github.com/virajrungta/viaduct) | MIT Claude Code plugin that turns a plain-English board description into a checked KiCad project with Gerbers and JLCPCB files. | `pcb` `tool` `open-source` `ai-built-tool` `added 2026-12-23` |
+| [KiCad WebView](https://wayri.github.io/kicad-webview) | MPL-2.0 npm/CDN component that embeds interactive KiCad schematic, PCB and 3D viewers in any web page. | `pcb` `tool` `open-source` `open hardware` `added 2026-12-23` |
+| [RealPCB](https://github.com/esunalabs/realpcb) | Open benchmark with 20 real open-hardware KiCad boards to practise placement and routing, graded by DRC against the released layout. | `pcb` `open-source` `pbl-project` `added 2026-12-23` |
+| [FED Guide to High-Speed PCB Design](https://www.fed.de/en/specialist-topics/guide-to-high-speed-printed-circuit-board-design) | Free guide from the German FED association covering high-speed layout fundamentals with a long appendix of free SI/PDN/impedance tools. | `pcb` `blog` `book` `free (proprietary)` `added 2026-12-23` |
+| [Guide to Basic PCB Design Using KiCad (IEEE SB)](https://ieeesb.nl/wp-content/uploads/2026/04/Guide_to_PCB_design_2026.pdf) | Free step-by-step student PDF taking a first PCB from schematic to layout in KiCad, with do's and don'ts. | `pcb` `course` `book` `added 2026-12-23` |
+| [Custom 4-Port SATA Backplane: Design, Simulate, Build](https://blog.hirnschall.net/4x-sata-backplane/) | Deep practical write-up of a 4-layer high-speed board covering stackup, 100-ohm differential impedance, simulation and build. | `pcb` `blog` `pbl-project` `added 2026-12-23` |
+| [OSHE 2.4GHz WiFi Detector](https://www.opensourceforu.com/2026/12/open-source-hardware-design-enables-diy-wi-fi-detector/) | Michigan Tech's open-hardware RF detector with KiCad files, Arduino firmware, BOM and enclosure, showing 50-ohm RF layout practice. | `pcb` `rf` `open hardware` `pbl-project` `open-source` `added 2026-12-23` |
+| [Designing PCBs (CMRC Avionics Guide)](https://avionics.rocketcommand.org/hw-guides/designing-pcbs) | Concise rocketry-team guide to practical PCB design rules for power traces, differential pairs and antenna keep-outs. | `pcb` `blog` `course` `added 2026-12-23` |
 
 <sub>[⬆ back to top](#contents)</sub>
 
@@ -1434,4 +1444,4 @@ Found a great free or open-source electronics resource? See [CONTRIBUTING.md](CO
 This list is released under CC0 1.0. Each linked resource keeps its own licence.
 
 
-<sub>Last generated 2026-12-22.</sub>
+<sub>Last generated 2026-12-23.</sub>
