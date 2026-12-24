@@ -1,6 +1,6 @@
 # Awesome Free Electronics ⚡
 
-![Resources](https://img.shields.io/badge/resources-1325-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
+![Resources](https://img.shields.io/badge/resources-1336-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
 
 A curated list of **free and open-source** electronics tools, simulators, calculators, blogs, YouTube channels, courses, free assets and project-based-learning (PBL) projects, from basic electronics to analog, digital, PCB design, embedded systems, IoT, VLSI, FPGA, robotics, PLC, RF, power electronics and more.
 
@@ -19,7 +19,7 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 - [🧾 Calculators & Reference Tools](#calculators--reference-tools) (48)
 - [🗂️ PCB Community Projects & Free Assets](#pcb-community-projects--free-assets) (60)
 - [📺 YouTube, Blogs, Courses, Communities & AI-Built Tools](#youtube-blogs-courses-communities--ai-built-tools) (63)
-- [🆕 Latest Additions](#latest-additions) (625)
+- [🆕 Latest Additions](#latest-additions) (636)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -1430,6 +1430,17 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 | [Custom 4-Port SATA Backplane: Design, Simulate, Build](https://blog.hirnschall.net/4x-sata-backplane/) | Deep practical write-up of a 4-layer high-speed board covering stackup, 100-ohm differential impedance, simulation and build. | `pcb` `blog` `pbl-project` `added 2026-12-23` |
 | [OSHE 2.4GHz WiFi Detector](https://www.opensourceforu.com/2026/12/open-source-hardware-design-enables-diy-wi-fi-detector/) | Michigan Tech's open-hardware RF detector with KiCad files, Arduino firmware, BOM and enclosure, showing 50-ohm RF layout practice. | `pcb` `rf` `open hardware` `pbl-project` `open-source` `added 2026-12-23` |
 | [Designing PCBs (CMRC Avionics Guide)](https://avionics.rocketcommand.org/hw-guides/designing-pcbs) | Concise rocketry-team guide to practical PCB design rules for power traces, differential pairs and antenna keep-outs. | `pcb` `blog` `course` `added 2026-12-23` |
+| [esp32sim Browser Demo](https://mikroverk.github.io/esp32sim/) | Run ESP32 firmware with displays, LEDs and WiFi emulation in a browser tab with nothing to install. | `embedded` `iot` `simulator` `open-source` `added 2026-12-24` |
+| [BitBang ESP32](https://github.com/richlegrand/bitbang-esp32) | MIT ESP-IDF component giving an ESP32 a peer-to-peer WebRTC link to its web pages, camera and console without cloud. | `embedded` `iot` `tool` `open-source` `added 2026-12-24` |
+| [IoT Assistant](https://iot-assistant.github.io/) | Open-source web app to manage MQTT, HTTP and TTN IoT devices, with ESP32 Arduino libraries and examples. | `iot` `tool` `open-source` `added 2026-12-24` |
+| [Interactive Hardware Interfacing](https://interactive-hardware-interfacing.github.io/) | Browser instruments over Web Serial for ESP32-C3 demos with firmware, wiring diagrams and a no-hardware demo mode. | `embedded` `simulator` `course` `open-source` `added 2026-12-24` |
+| [Scrutiny Debugger](https://scrutinydebugger.com/) | Open-source probe-less debugging, visualization and testing tool for C, C++ and Rust firmware over serial, CAN, UDP or RTT. | `embedded` `tool` `open-source` `added 2026-12-24` |
+| [AgentLA](https://github.com/rambros3d/AgentLA) | Open-source RP2040/RP2350 probe combining programmer, CMSIS-DAP debugger, 10-channel logic analyzer and bus bridges with a web UI. | `embedded` `tool` `open-source` `added 2026-12-24` |
+| [Pico.Lab](https://hackaday.io/project/207129-picolab-web-gui-embedded-multitool) | Open-source RP2350 bench tool with web-served scope, logic analyzer, adjustable PSU and UART/SPI/I2C masters. | `embedded` `tool` `open-hardware` `open-source` `added 2026-12-24` |
+| [Ferrous Systems Rust Exercises](https://github.com/ferrous-systems/rust-exercises) | Creative Commons embedded Rust training exercises now including advanced STM32 Cortex-M material. | `embedded` `course` `open-source` `added 2026-12-24` |
+| [Arm Learning Path: Raspberry Pi Pico](https://learn.arm.com/learning-paths/embedded-and-microcontrollers/rpi_pico/) | Free Arm tutorial covering Pico SDK setup, hello world, performance measurement and gdb debugging. | `embedded` `course` `free (proprietary)` `added 2026-12-24` |
+| [QCCOM Serial and Embedded Debugging Toolkit](https://www.linuxlinks.com/qccom-serial-embedded-debugging-toolkit) | Free open-source GUI combining serial, network diagnostics, protocol messages and firmware analysis for embedded developers. | `embedded` `tool` `open-source` `added 2026-12-24` |
+| [Zephyr from Zero on Nucleo-F401RE](https://derekmolloy.ie/zephyr-from-zero-on-the-st-nucleo-f401re-watching-the-scheduler-work/) | Derek Molloy's deep hands-on walkthrough of Zephyr builds and scheduler behaviour on an STM32 Nucleo. | `embedded` `blog` `open-source` `added 2026-12-24` |
 
 <sub>[⬆ back to top](#contents)</sub>
 
@@ -1444,4 +1455,4 @@ Found a great free or open-source electronics resource? See [CONTRIBUTING.md](CO
 This list is released under CC0 1.0. Each linked resource keeps its own licence.
 
 
-<sub>Last generated 2026-12-23.</sub>
+<sub>Last generated 2026-12-24.</sub>
