@@ -1,6 +1,6 @@
 # Awesome Free Electronics ⚡
 
-![Resources](https://img.shields.io/badge/resources-1336-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
+![Resources](https://img.shields.io/badge/resources-1344-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
 
 A curated list of **free and open-source** electronics tools, simulators, calculators, blogs, YouTube channels, courses, free assets and project-based-learning (PBL) projects, from basic electronics to analog, digital, PCB design, embedded systems, IoT, VLSI, FPGA, robotics, PLC, RF, power electronics and more.
 
@@ -19,7 +19,7 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 - [🧾 Calculators & Reference Tools](#calculators--reference-tools) (48)
 - [🗂️ PCB Community Projects & Free Assets](#pcb-community-projects--free-assets) (60)
 - [📺 YouTube, Blogs, Courses, Communities & AI-Built Tools](#youtube-blogs-courses-communities--ai-built-tools) (63)
-- [🆕 Latest Additions](#latest-additions) (636)
+- [🆕 Latest Additions](#latest-additions) (644)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -1441,6 +1441,14 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 | [Arm Learning Path: Raspberry Pi Pico](https://learn.arm.com/learning-paths/embedded-and-microcontrollers/rpi_pico/) | Free Arm tutorial covering Pico SDK setup, hello world, performance measurement and gdb debugging. | `embedded` `course` `free (proprietary)` `added 2026-12-24` |
 | [QCCOM Serial and Embedded Debugging Toolkit](https://www.linuxlinks.com/qccom-serial-embedded-debugging-toolkit) | Free open-source GUI combining serial, network diagnostics, protocol messages and firmware analysis for embedded developers. | `embedded` `tool` `open-source` `added 2026-12-24` |
 | [Zephyr from Zero on Nucleo-F401RE](https://derekmolloy.ie/zephyr-from-zero-on-the-st-nucleo-f401re-watching-the-scheduler-work/) | Derek Molloy's deep hands-on walkthrough of Zephyr builds and scheduler behaviour on an STM32 Nucleo. | `embedded` `blog` `open-source` `added 2026-12-24` |
+| [SolarMind-XR](https://github.com/energcoiraqit-del/SolarMind-XR) | Open-source (MIT) bilingual 3D solar PV training lab with 26 equipment pieces and inverter fault scenarios, running offline in browser or WebXR. | `power` `solar` `tool` `open-source` `added 2026-12-25` |
+| [LiftLab Drone Simulator](https://mrtksn.github.io/liftlab/) | Browser drone simulator running real ESP32 flight-controller C code compiled to WebAssembly. | `robotics` `drones` `simulator` `ai-built-tool` `added 2026-12-25` |
+| [C58 Crunch Sky](https://github.com/CODECRUNCHWORLDWIDE/C58-CRUNCH-SKY) | Free GPL 12-week course on drone autonomy from flight physics to swarms, all flown first in PX4/ArduPilot SITL and Gazebo. | `drones` `course` `open-source` `added 2026-12-25` |
+| [Power System Simulation Lab](https://github.com/bertramwooster/power-system-lab) | Eleven power-system experiments in Python (pandapower) with an interactive web lab manual. | `power` `pbl-project` `open-source` `added 2026-12-25` |
+| [MATLAB Simulink Energy Lab](https://github.com/mohammadrezwankhan/matlab-simulink-energy-lab) | Reduced-order battery, thermal, converter and BESS control models with transparent equations and runnable examples. | `power` `simulator` `open-source` `added 2026-12-25` |
+| [DycTh 3D Simulator](https://dycth.vercel.app/) | MIT browser simulator with 3D circuits and real emulated firmware for Arduino, Pico, ESP32 and Raspberry Pi. | `embedded` `simulator` `ai-built-tool` `open-source` `added 2026-12-25` |
+| [MuJoCo FPV Drone Lab](https://npulsar-droid.github.io/qiita-advent-media-2026/mujoco_fpv_drone_lab/en.html) | Zero-dependency browser FPV drone and wind-gust simulator with SO(3) geometric control, explained in a DEV Community write-up. | `drones` `simulator` `tool` `added 2026-12-25` |
+| [ScienceTinker Robotics Challenges](https://sciencetinker.com/robotics/) | 30 free in-browser challenges coding a 3D robot car and arm in Arduino C++ or MicroPython with PID, encoders and kinematics, plus robot calculators. | `robotics` `simulator` `course` `free (proprietary)` `added 2026-12-25` |
 
 <sub>[⬆ back to top](#contents)</sub>
 
@@ -1455,4 +1463,4 @@ Found a great free or open-source electronics resource? See [CONTRIBUTING.md](CO
 This list is released under CC0 1.0. Each linked resource keeps its own licence.
 
 
-<sub>Last generated 2026-12-24.</sub>
+<sub>Last generated 2026-12-25.</sub>
