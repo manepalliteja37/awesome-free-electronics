@@ -1,6 +1,6 @@
 # Awesome Free Electronics ⚡
 
-![Resources](https://img.shields.io/badge/resources-1344-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
+![Resources](https://img.shields.io/badge/resources-1353-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
 
 A curated list of **free and open-source** electronics tools, simulators, calculators, blogs, YouTube channels, courses, free assets and project-based-learning (PBL) projects, from basic electronics to analog, digital, PCB design, embedded systems, IoT, VLSI, FPGA, robotics, PLC, RF, power electronics and more.
 
@@ -19,7 +19,7 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 - [🧾 Calculators & Reference Tools](#calculators--reference-tools) (48)
 - [🗂️ PCB Community Projects & Free Assets](#pcb-community-projects--free-assets) (60)
 - [📺 YouTube, Blogs, Courses, Communities & AI-Built Tools](#youtube-blogs-courses-communities--ai-built-tools) (63)
-- [🆕 Latest Additions](#latest-additions) (644)
+- [🆕 Latest Additions](#latest-additions) (653)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -1449,6 +1449,15 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 | [DycTh 3D Simulator](https://dycth.vercel.app/) | MIT browser simulator with 3D circuits and real emulated firmware for Arduino, Pico, ESP32 and Raspberry Pi. | `embedded` `simulator` `ai-built-tool` `open-source` `added 2026-12-25` |
 | [MuJoCo FPV Drone Lab](https://npulsar-droid.github.io/qiita-advent-media-2026/mujoco_fpv_drone_lab/en.html) | Zero-dependency browser FPV drone and wind-gust simulator with SO(3) geometric control, explained in a DEV Community write-up. | `drones` `simulator` `tool` `added 2026-12-25` |
 | [ScienceTinker Robotics Challenges](https://sciencetinker.com/robotics/) | 30 free in-browser challenges coding a 3D robot car and arm in Arduino C++ or MicroPython with PID, encoders and kinematics, plus robot calculators. | `robotics` `simulator` `course` `free (proprietary)` `added 2026-12-25` |
+| [ESP-SDR Demo](https://interactive-hardware-interfacing.github.io/espsdr-demo/) | Browser lab that turns a XIAO ESP32-C3 into a 2.4 GHz SDR with live spectrum, waterfall and raw I/Q, plus guided labs and a no-hardware mode. | `rf-dsp` `sdr` `simulator` `tool` `open-source` `added 2026-12-26` |
+| [Browser SDR Receiver (Chris Collins)](https://geekychris.github.io/tools/sdr/) | In-browser SDR via WebUSB RTL-SDR, rtl_tcp or IQ files with waterfall, WBFM/NBFM/AM/SSB/CW demodulation and recording. | `rf-dsp` `sdr` `tool` `free (proprietary)` `added 2026-12-26` |
+| [RFSpace](https://himalayanlabs.ai/blog/introducing-rfspace/) | Free interactive RF learning space with 23 calculators, 19 animated explainers and 19 hands-on workshops. | `rf-dsp` `calculator` `course` `free (proprietary)` `added 2026-12-26` |
+| [RFos.net](https://www.rfos.net/) | Free RF/SIGINT toolkit with a signal simulator, 12 RF calculators and 41 interactive course topic pages. | `rf-dsp` `sdr` `simulator` `calculator` `course` `free (proprietary)` `added 2026-12-26` |
+| [Ham Radio Tools](https://github.com/armysarge/ham-radio-tools) | MIT-licensed offline-first ham radio workbench with RF calculators, antenna designers and grid-square tools. | `rf-dsp` `calculator` `tool` `open-source` `added 2026-12-26` |
+| [RF Modulation Simulator](https://github.com/2K-GH/rf-modulation-simulator) | MIT-licensed single-file HTML simulator comparing OOK, FSK, BPSK and LoRa CSS waveforms, spectra and noise response. | `rf-dsp` `simulator` `tool` `open-source` `added 2026-12-26` |
+| [Spectrum Lab (ihor.sh)](https://ihor.sh/radio/) | Browser SDR receiver walkthrough that loads RTL-SDR recordings and shows what each DSP stage does to the signal. | `rf-dsp` `sdr` `tool` `free (proprietary)` `added 2026-12-26` |
+| [Radio From Scratch](https://ihor.sh/radio/course/) | Visual, 3Blue1Brown-style course that builds a software radio receiver from the ground up. | `rf-dsp` `sdr` `course` `free (proprietary)` `added 2026-12-26` |
+| [OERadio Tools](http://oeradio.at/en/tools) | Free ham radio web tools: antenna pattern visualiser, coax loss calculator, ICNIRP safety computer and QSO trainers. | `rf-dsp` `calculator` `tool` `free (proprietary)` `added 2026-12-26` |
 
 <sub>[⬆ back to top](#contents)</sub>
 
@@ -1463,4 +1472,4 @@ Found a great free or open-source electronics resource? See [CONTRIBUTING.md](CO
 This list is released under CC0 1.0. Each linked resource keeps its own licence.
 
 
-<sub>Last generated 2026-12-25.</sub>
+<sub>Last generated 2026-12-26.</sub>
