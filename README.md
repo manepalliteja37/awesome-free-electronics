@@ -1,6 +1,6 @@
 # Awesome Free Electronics ⚡
 
-![Resources](https://img.shields.io/badge/resources-1353-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
+![Resources](https://img.shields.io/badge/resources-1364-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
 
 A curated list of **free and open-source** electronics tools, simulators, calculators, blogs, YouTube channels, courses, free assets and project-based-learning (PBL) projects, from basic electronics to analog, digital, PCB design, embedded systems, IoT, VLSI, FPGA, robotics, PLC, RF, power electronics and more.
 
@@ -19,7 +19,7 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 - [🧾 Calculators & Reference Tools](#calculators--reference-tools) (48)
 - [🗂️ PCB Community Projects & Free Assets](#pcb-community-projects--free-assets) (60)
 - [📺 YouTube, Blogs, Courses, Communities & AI-Built Tools](#youtube-blogs-courses-communities--ai-built-tools) (63)
-- [🆕 Latest Additions](#latest-additions) (653)
+- [🆕 Latest Additions](#latest-additions) (664)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -1458,6 +1458,17 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 | [Spectrum Lab (ihor.sh)](https://ihor.sh/radio/) | Browser SDR receiver walkthrough that loads RTL-SDR recordings and shows what each DSP stage does to the signal. | `rf-dsp` `sdr` `tool` `free (proprietary)` `added 2026-12-26` |
 | [Radio From Scratch](https://ihor.sh/radio/course/) | Visual, 3Blue1Brown-style course that builds a software radio receiver from the ground up. | `rf-dsp` `sdr` `course` `free (proprietary)` `added 2026-12-26` |
 | [OERadio Tools](http://oeradio.at/en/tools) | Free ham radio web tools: antenna pattern visualiser, coax loss calculator, ICNIRP safety computer and QSO trainers. | `rf-dsp` `calculator` `tool` `free (proprietary)` `added 2026-12-26` |
+| [Learn Electronics (BasicElectronics)](https://github.com/CostiCatargiu/BasicElectronics) | Free bilingual interactive electronics course with live current-flow animations, editable circuits, browser Python and exercises. | `basics` `course` `ai-built-tool` `free (proprietary)` `added 2026-12-27` |
+| [Elec Class](https://elec-class.com/en) | Free no-sign-up electricity course with 350+ solved problems and a virtual breadboard lab that solves circuits live. | `basics` `course` `simulator` `free (proprietary)` `added 2026-12-27` |
+| [Learn Arduino 3D Lab](https://learnarduino.tech/) | Browser 3D Arduino lab that compiles real sketches to WebAssembly on a simulated ATmega328P with free tutorials. | `embedded` `simulator` `course` `open-source` `added 2026-12-27` |
+| [CircuitPlan](https://circuitplan.com/) | Free open-source web app that turns a schematic photo into a step-by-step 3D breadboard build plan. | `basics` `pcb` `tool` `open-source` `added 2026-12-27` |
+| [Au courant](https://github.com/MGC-34/au-courant) | Free ad-free French/English beginner electronics app with 28 lessons, spaced-repetition exercises and a 3D breadboard workshop. | `basics` `course` `ai-built-tool` `free (proprietary)` `added 2026-12-27` |
+| [EasyDrawCircuit](https://dev.to/hiroshi_sugimura/easydrawcircuit-free-browser-circuit-breadboard-diagram-editor-for-arduinoesp32-bom-svgpdf-4fpo) | Free zero-install browser editor with synced breadboard and schematic views, 226+ parts and BOM, SVG and PDF export. | `embedded` `tool` `free (proprietary)` `added 2026-12-27` |
+| [Radio-Frequency Integrated Circuits (JKU)](https://iic-jku.github.io/radio-frequency-integrated-circuits/rfic.html) | Apache-2.0 university RFIC course notes with Jupyter notebooks for calculations. | `rf-dsp` `course` `open-source` `added 2026-12-27` |
+| [TU/e Electrical Engineering Notes](https://danieltyukov.github.io/tue-notes/) | Obsidian-vault course notes from the TU/e EE bachelor covering electronics, signals and control, open to contributions. | `basics` `course` `blog` `open-source` `added 2026-12-27` |
+| [Arduino Mega 2560 from Zero](https://github.com/mohamedtorad1-web/arduino-mega-from-zero) | 24-episode free beginner course with a video and ready-to-upload sketch for every episode, English and Arabic subtitles. | `embedded` `course` `youtube` `open-source` `added 2026-12-27` |
+| [Interactive Electrical Engineering Notes](https://github.com/DavidWisniewski001/Electrical-Engineering) | Animated college EE lessons on circuit analysis, electrical machines, position sensors and Maxwell's equations with editable problems. | `basics` `course` `ai-built-tool` `free (proprietary)` `added 2026-12-27` |
+| [Electronics-ed](https://www.electronics-ed.com/) | Free step-by-step tutorials and YouTube videos on VLSI physical design, FPGA, Verilog and embedded C. | `digital` `fpga` `vlsi` `blog` `youtube` `free (proprietary)` `added 2026-12-27` |
 
 <sub>[⬆ back to top](#contents)</sub>
 
@@ -1472,4 +1483,4 @@ Found a great free or open-source electronics resource? See [CONTRIBUTING.md](CO
 This list is released under CC0 1.0. Each linked resource keeps its own licence.
 
 
-<sub>Last generated 2026-12-26.</sub>
+<sub>Last generated 2026-12-27.</sub>
