@@ -1,6 +1,6 @@
 # Awesome Free Electronics ⚡
 
-![Resources](https://img.shields.io/badge/resources-1364-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
+![Resources](https://img.shields.io/badge/resources-1377-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
 
 A curated list of **free and open-source** electronics tools, simulators, calculators, blogs, YouTube channels, courses, free assets and project-based-learning (PBL) projects, from basic electronics to analog, digital, PCB design, embedded systems, IoT, VLSI, FPGA, robotics, PLC, RF, power electronics and more.
 
@@ -19,7 +19,7 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 - [🧾 Calculators & Reference Tools](#calculators--reference-tools) (48)
 - [🗂️ PCB Community Projects & Free Assets](#pcb-community-projects--free-assets) (60)
 - [📺 YouTube, Blogs, Courses, Communities & AI-Built Tools](#youtube-blogs-courses-communities--ai-built-tools) (63)
-- [🆕 Latest Additions](#latest-additions) (664)
+- [🆕 Latest Additions](#latest-additions) (677)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -1469,6 +1469,19 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 | [Arduino Mega 2560 from Zero](https://github.com/mohamedtorad1-web/arduino-mega-from-zero) | 24-episode free beginner course with a video and ready-to-upload sketch for every episode, English and Arabic subtitles. | `embedded` `course` `youtube` `open-source` `added 2026-12-27` |
 | [Interactive Electrical Engineering Notes](https://github.com/DavidWisniewski001/Electrical-Engineering) | Animated college EE lessons on circuit analysis, electrical machines, position sensors and Maxwell's equations with editable problems. | `basics` `course` `ai-built-tool` `free (proprietary)` `added 2026-12-27` |
 | [Electronics-ed](https://www.electronics-ed.com/) | Free step-by-step tutorials and YouTube videos on VLSI physical design, FPGA, Verilog and embedded C. | `digital` `fpga` `vlsi` `blog` `youtube` `free (proprietary)` `added 2026-12-27` |
+| [Lazy Sim](https://atselag.github.io/lazy-sim/) | Browser circuit simulator with 154 parts, ngspice solving, animated currents and C-programmable microcontrollers; GPL-3.0, no install or account. | `basics` `analog` `simulator` `open-source` `added 2026-12-28` |
+| [SparkBench](https://github.com/shivamgoyal15/spark-bench) | MIT-licensed in-browser transient circuit simulator with 555, MOSFETs, op-amps, transformers and a built-in tutorial. | `basics` `analog` `simulator` `open-source` `added 2026-12-28` |
+| [Learntronics](https://github.com/alainrk/learntronics) | Beginner electronics course with a live simulated circuit in every lesson plus a sandbox, built with plain JavaScript and Vite. | `basics` `course` `simulator` `free (proprietary)` `added 2026-12-28` |
+| [Breadboard Lab](https://github.com/darinatx/breadboard-lab) | Browser breadboard simulator and course for desktop and phone where overloaded parts fail and tell you why. | `basics` `course` `simulator` `free (proprietary)` `added 2026-12-28` |
+| [Breadboard Learning Simulator](https://hashi-kazu.github.io/breadboard-sim/) | Japanese-language browser breadboard simulator for practicing wiring and seeing failures without real parts. | `basics` `simulator` `free (proprietary)` `added 2026-12-28` |
+| [MackDin](https://github.com/mcvnh/mackdin) | MIT-licensed schematic editor with ngspice WebAssembly, DC/AC/transient analysis and waveform viewer, all in the browser. | `analog` `simulator` `open-source` `added 2026-12-28` |
+| [CircuitCoach](https://github.com/nevodesigns/circuitcoach) | MIT virtual-breadboard simulator with fault diagnosis and measurements; the optional AI tutor only explains faults the simulator found. | `basics` `embedded` `simulator` `ai-built-tool` `open-source` `added 2026-12-28` |
+| [ElectroLab](https://baldwincdanielm-ui.github.io/ElectroLab/) | Bilingual offline-capable DC/AC circuit lab with a dual-channel scope, Bode plots, CSV export and five guided experiments. | `basics` `analog` `simulator` `open-source` `added 2026-12-28` |
+| [Learn Analog Design with LTspice](https://github.com/dhirajkrishnas/LTspice_Examples) | Free 23-lesson LTspice course with planted bugs, ending in a 100 VA inverter and an on-chip regulator. | `analog` `course` `pbl-project` `open-source` `added 2026-12-28` |
+| [ASIC Network Analog Tutorials](https://asic-network.github.io/analog-tutorials) | Tutorials taking an inverter and a ring oscillator from schematic to layout with open-source IIC-OSIC-TOOLS. | `analog` `vlsi` `course` `open-source` `added 2026-12-28` |
+| [CircuitGenome](https://github.com/analog-ml/CircuitGenome) | MIT Python toolkit that synthesizes and SPICE-verifies op-amp, LDO, comparator, VCO and filter topologies from modular blocks. | `analog` `tool` `open-source` `added 2026-12-28` |
+| [Chris Collins Circuit Simulator](https://geekychris.github.io/tools/circuit-sim/) | Free browser simulator with DC/AC/transient, Monte Carlo, noise analysis and a virtual instrument bench cross-checked against ngspice. | `basics` `analog` `simulator` `free (proprietary)` `added 2026-12-28` |
+| [ngspice in the Browser](https://geekychris.github.io/tools/spice/) | Netlist editor running real ngspice 47 in WebAssembly with .ac/.tran/.noise, Monte Carlo, Bode plots and KiCad import. | `analog` `simulator` `free (proprietary)` `added 2026-12-28` |
 
 <sub>[⬆ back to top](#contents)</sub>
 
@@ -1483,4 +1496,4 @@ Found a great free or open-source electronics resource? See [CONTRIBUTING.md](CO
 This list is released under CC0 1.0. Each linked resource keeps its own licence.
 
 
-<sub>Last generated 2026-12-27.</sub>
+<sub>Last generated 2026-12-28.</sub>
