@@ -1,6 +1,6 @@
 # Awesome Free Electronics ⚡
 
-![Resources](https://img.shields.io/badge/resources-1377-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
+![Resources](https://img.shields.io/badge/resources-1390-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
 
 A curated list of **free and open-source** electronics tools, simulators, calculators, blogs, YouTube channels, courses, free assets and project-based-learning (PBL) projects, from basic electronics to analog, digital, PCB design, embedded systems, IoT, VLSI, FPGA, robotics, PLC, RF, power electronics and more.
 
@@ -19,7 +19,7 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 - [🧾 Calculators & Reference Tools](#calculators--reference-tools) (48)
 - [🗂️ PCB Community Projects & Free Assets](#pcb-community-projects--free-assets) (60)
 - [📺 YouTube, Blogs, Courses, Communities & AI-Built Tools](#youtube-blogs-courses-communities--ai-built-tools) (63)
-- [🆕 Latest Additions](#latest-additions) (677)
+- [🆕 Latest Additions](#latest-additions) (690)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -1482,6 +1482,19 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 | [CircuitGenome](https://github.com/analog-ml/CircuitGenome) | MIT Python toolkit that synthesizes and SPICE-verifies op-amp, LDO, comparator, VCO and filter topologies from modular blocks. | `analog` `tool` `open-source` `added 2026-12-28` |
 | [Chris Collins Circuit Simulator](https://geekychris.github.io/tools/circuit-sim/) | Free browser simulator with DC/AC/transient, Monte Carlo, noise analysis and a virtual instrument bench cross-checked against ngspice. | `basics` `analog` `simulator` `free (proprietary)` `added 2026-12-28` |
 | [ngspice in the Browser](https://geekychris.github.io/tools/spice/) | Netlist editor running real ngspice 47 in WebAssembly with .ac/.tran/.noise, Monte Carlo, Bode plots and KiCad import. | `analog` `simulator` `free (proprietary)` `added 2026-12-28` |
+| [Nandland Studio](https://github.com/russell-merrick/nandland-studio) | MIT-licensed local browser IDE for Verilog/VHDL with bundled open toolchain: simulate, inspect synthesized hardware and program boards like the Go Board. | `fpga` `digital` `tool` `open-source` `added 2026-12-29` |
+| [Chip Studio](https://anatomik5.github.io/chip-studio/app/?lang=en) | MIT visual CPU and RISC-V simulator where you design a processor, edit Verilog, run C/assembly and trace signals cycle by cycle. | `digital` `simulator` `open-source` `pbl-project` `added 2026-12-29` |
+| [RustEDA](https://github.com/lab-emi/RustEDA) | Apache-2.0 suite of chip design tools in Rust for digital and mixed-signal verification with checks inside the design loop. | `vlsi` `digital` `tool` `open-source` `added 2026-12-29` |
+| [LanEx](https://github.com/lanex-eda/lanex) | Apache-2.0 browser cockpit and IDE for the LibreLane RTL-to-GDSII flow with a guided 'make my first chip' path. | `vlsi` `digital` `tool` `open-source` `added 2026-12-29` |
+| [Booley](https://github.com/boldaxolotl/booley) | Apache-2.0 agentic development environment for RTL design and verification built on Verilator, Yosys, OpenROAD and FuseSoC. | `vlsi` `digital` `tool` `open-source` `added 2026-12-29` |
+| [veriforge](https://github.com/chiplukes/veriforge) | MIT Python library to parse, generate and simulate Verilog/SystemVerilog with a Python hardware DSL and language server. | `digital` `tool` `open-source` `added 2026-12-29` |
+| [emulsiV](https://eseo-tech.github.io/emulsiV/) | MPL-2.0 visual simulator of a minimal 32-bit RISC-V processor that animates data flow for teaching computer architecture. | `digital` `simulator` `open-source` `added 2026-12-29` |
+| [Ripes](https://github.com/mortbopet/Ripes) | Graphical RISC-V processor simulator and assembly editor that visualizes pipeline stages, widely used in computer architecture courses. | `digital` `simulator` `open-source` `added 2026-12-29` |
+| [RARS](https://github.com/TheThirdOne/rars) | RISC-V Assembler and Runtime Simulator, a lightweight IDE for writing and debugging RISC-V assembly. | `digital` `simulator` `open-source` `added 2026-12-29` |
+| [OpenSTA](https://github.com/The-OpenROAD-Project/OpenSTA) | Open-source gate-level static timing analyzer used inside OpenROAD, reading Liberty, SDC and Verilog netlists. | `vlsi` `tool` `open-source` `added 2026-12-29` |
+| [CIRCT](https://github.com/llvm/circt) | LLVM-based compiler infrastructure for hardware design (MLIR dialects), the backend behind Chisel/FIRRTL and other HDLs. | `vlsi` `digital` `tool` `open-source` `added 2026-12-29` |
+| [Surelog](https://github.com/chipsalliance/Surelog) | Apache-2.0 SystemVerilog 2017 parser, preprocessor and elaborator with UHDM output for open EDA flows. | `vlsi` `digital` `tool` `open-source` `added 2026-12-29` |
+| [CH32V003 Journey](https://github.com/shakir-abdo/ch32v003-journey) | MIT bilingual 22-lesson register-level bare-metal RISC-V curriculum for the 30-cent CH32V003 with in-browser simulator and WebUSB flashing. | `embedded` `digital` `course` `pbl-project` `open-source` `added 2026-12-29` |
 
 <sub>[⬆ back to top](#contents)</sub>
 
@@ -1496,4 +1509,4 @@ Found a great free or open-source electronics resource? See [CONTRIBUTING.md](CO
 This list is released under CC0 1.0. Each linked resource keeps its own licence.
 
 
-<sub>Last generated 2026-12-28.</sub>
+<sub>Last generated 2026-12-29.</sub>
