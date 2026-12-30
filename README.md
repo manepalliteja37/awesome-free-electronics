@@ -1,6 +1,6 @@
 # Awesome Free Electronics ⚡
 
-![Resources](https://img.shields.io/badge/resources-1390-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
+![Resources](https://img.shields.io/badge/resources-1400-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
 
 A curated list of **free and open-source** electronics tools, simulators, calculators, blogs, YouTube channels, courses, free assets and project-based-learning (PBL) projects, from basic electronics to analog, digital, PCB design, embedded systems, IoT, VLSI, FPGA, robotics, PLC, RF, power electronics and more.
 
@@ -19,7 +19,7 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 - [🧾 Calculators & Reference Tools](#calculators--reference-tools) (48)
 - [🗂️ PCB Community Projects & Free Assets](#pcb-community-projects--free-assets) (60)
 - [📺 YouTube, Blogs, Courses, Communities & AI-Built Tools](#youtube-blogs-courses-communities--ai-built-tools) (63)
-- [🆕 Latest Additions](#latest-additions) (690)
+- [🆕 Latest Additions](#latest-additions) (700)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -1495,6 +1495,16 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 | [CIRCT](https://github.com/llvm/circt) | LLVM-based compiler infrastructure for hardware design (MLIR dialects), the backend behind Chisel/FIRRTL and other HDLs. | `vlsi` `digital` `tool` `open-source` `added 2026-12-29` |
 | [Surelog](https://github.com/chipsalliance/Surelog) | Apache-2.0 SystemVerilog 2017 parser, preprocessor and elaborator with UHDM output for open EDA flows. | `vlsi` `digital` `tool` `open-source` `added 2026-12-29` |
 | [CH32V003 Journey](https://github.com/shakir-abdo/ch32v003-journey) | MIT bilingual 22-lesson register-level bare-metal RISC-V curriculum for the 30-cent CH32V003 with in-browser simulator and WebUSB flashing. | `embedded` `digital` `course` `pbl-project` `open-source` `added 2026-12-29` |
+| [Waffle EDA](https://github.com/YutingXu/waffle-eda) | MIT-licensed local-first schematic and PCB editor with Altium-style workflows that imports Altium, KiCad, EAGLE and EasyEDA projects and ships an MCP server. | `pcb` `tool` `open-source` `ai-built-tool` `added 2026-12-30` |
+| [Circuitwright](https://github.com/Mandarancio/circuitwright) | GPL-3.0 local-first code-driven EDA with schematic, PCB and 3D views, SPICE simulation, KiCad import/export, LSP and CLI. | `pcb` `tool` `open-source` `added 2026-12-30` |
+| [OpenCircuit](https://github.com/castlemilk/opencircuit) | MIT/Apache-2.0 cross-platform circuit design studio with browser and desktop apps, KiCad land patterns, ECO diffing and 13 interchange formats. | `pcb` `tool` `open-source` `added 2026-12-30` |
+| [godot-kad (PCB Studio)](https://github.com/sevensideorg/godot-kad) | MIT-licensed Godot-based desktop PCB studio with a Go CLI for laying out 2-8 layer boards and exporting KiCad 9 files. | `pcb` `tool` `open-source` `added 2026-12-30` |
+| [Copperhead](https://github.com/copperheadhq/copperhead) | Apache-2.0 open-source AI agent that turns hardware requirements into PCBs with built-in simulation and verification. | `pcb` `tool` `open-source` `ai-built-tool` `added 2026-12-30` |
+| [CircuitPilot](https://github.com/Paramveersingh-S/CircuitPilot) | MIT-licensed LLM-assisted PCB generator using a force-directed placement and net-aware router that outputs .kicad_pcb files, runnable via docker-compose. | `pcb` `tool` `open-source` `ai-built-tool` `added 2026-12-30` |
+| [KiCad Blood](https://github.com/BackplaneWorks/kicad-blood) | Experimental GPL-3.0 port of KiCad's board and schematic engine to the Blood language with a Rust desktop editor, ERC/DRC and Gerber export. | `pcb` `tool` `open-source` `added 2026-12-30` |
+| [pcbdc](https://github.com/thingsapart/pcbdc) | MPL-2.0 Python framework that describes a PCB as code and auto-places, routes and checks it into KiCad files with a C++ engine. | `pcb` `tool` `open-source` `added 2026-12-30` |
+| [OpenSCAD](https://openscad.org) | GPL script-based parametric 3D CAD, widely used for enclosures, mounts and mechanical parts of open hardware projects. | `pcb` `open hardware` `tool` `open-source` `3d-models` `added 2026-12-30` |
+| [OpenBoardView](https://github.com/openboardview/OpenBoardView) | Open-source viewer for .brd boardview files used in board-level repair and PCB inspection. | `pcb` `tool` `open-source` `added 2026-12-30` |
 
 <sub>[⬆ back to top](#contents)</sub>
 
@@ -1509,4 +1519,4 @@ Found a great free or open-source electronics resource? See [CONTRIBUTING.md](CO
 This list is released under CC0 1.0. Each linked resource keeps its own licence.
 
 
-<sub>Last generated 2026-12-29.</sub>
+<sub>Last generated 2026-12-30.</sub>
