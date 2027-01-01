@@ -1,6 +1,6 @@
 # Awesome Free Electronics ⚡
 
-![Resources](https://img.shields.io/badge/resources-1413-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
+![Resources](https://img.shields.io/badge/resources-1429-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
 
 A curated list of **free and open-source** electronics tools, simulators, calculators, blogs, YouTube channels, courses, free assets and project-based-learning (PBL) projects, from basic electronics to analog, digital, PCB design, embedded systems, IoT, VLSI, FPGA, robotics, PLC, RF, power electronics and more.
 
@@ -19,7 +19,7 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 - [🧾 Calculators & Reference Tools](#calculators--reference-tools) (48)
 - [🗂️ PCB Community Projects & Free Assets](#pcb-community-projects--free-assets) (60)
 - [📺 YouTube, Blogs, Courses, Communities & AI-Built Tools](#youtube-blogs-courses-communities--ai-built-tools) (63)
-- [🆕 Latest Additions](#latest-additions) (713)
+- [🆕 Latest Additions](#latest-additions) (729)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -1518,6 +1518,22 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 | [coreMQTT](https://github.com/FreeRTOS/coreMQTT) | MIT-licensed low-footprint MQTT 5.0 client library in C for embedded devices with pluggable transport. | `embedded` `iot` `tool` `open-source` `added 2026-12-31` |
 | [Zephyr RTOS Tutorial](https://github.com/maksimdrachov/zephyr-rtos-tutorial) | Step-by-step beginner Zephyr RTOS tutorial in C with exercises and solutions on GPIO, timers and interrupts. | `embedded` `course` `pbl-project` `open-source` `added 2026-12-31` |
 | [Wire Crunch Embedded Systems](https://github.com/CODECRUNCHWORLDWIDE/C7-WIRE-CRUNCH-EMBEDDED-SYSTEMS) | Open embedded curriculum covering FreeRTOS/Zephyr architecture, BLE, Wi-Fi, LoRaWAN, Thread, Matter, MQTT and CoAP. | `embedded` `iot` `course` `open-source` `added 2026-12-31` |
+| [FPV Lab](https://github.com/klarkasalto/fpv-lab) | MIT-licensed offline FPV drone learning app with 11 modules, 49 topics, calculators and a virtual flight-controller sandbox (web and Android). | `robotics` `drones` `course` `open-source` `added 2027-01-01` |
+| [Cold Start: Winter Microgrid Workshop](https://github.com/RyansOpenSourceRice/Cold-Start-Winter-Microgrid-Workshop) | Apache-2.0 browser-first Godot game where you wire a solar microgrid in winter conditions. | `power` `solar` `simulator` `pbl-project` `open-source` `added 2027-01-01` |
+| [Seeed reBot Physical AI Course](https://wiki.seeedstudio.com/robotics/rebot_physical_ai_course_introduction/) | Free 39-chapter course on the open-source reBot arm covering control, ROS 2, imitation learning, VLA and MuJoCo/Isaac Sim. | `robotics` `course` `free (proprietary)` `added 2027-01-01` |
+| [Seeed SO-ARM Physical AI Course](https://wiki.seeedstudio.com/robotics/soarm_physical_ai_course_introduction) | Free 22-chapter course for the open-source SO-ARM100/101 arm: assembly, servo control, LeRobot imitation learning and GR00T VLA. | `robotics` `course` `free (proprietary)` `added 2027-01-01` |
+| [reBot-DevArm](https://github.com/Seeed-Projects/reBot-DevArm) | Fully open-source robotic arm with design files, BOM, Python SDK, ROS 1/2, Isaac Sim and LeRobot support. | `robotics` `open-hardware` `open-source` `added 2027-01-01` |
+| [Full Stack Robotics (interactive lessons)](https://robotics.jewelnath.dev/) | Free bilingual (Bangla/English) course of 147 interactive lessons across 16 steps, from voltage and current to a finished robot. | `robotics` `basics` `course` `ai-built-tool` `added 2027-01-01` |
+| [PLC-SIMU](https://github.com/manuelrdev/plc-simu) | Desktop ladder-logic trainer with a simulated MicroLogix 1100, 20 guided experiments and unit exams. | `plc` `simulator` `course` `open-source` `added 2027-01-01` |
+| [Mechatronics Virtual Lab](https://ethantr998-blip.github.io/mechatronics-virtual-lab/) | Browser lab to wire a 400 V motor-starter cabinet, program an S7-1200 in ladder logic and find faults in a sorting station. | `plc` `mechatronics` `simulator` `ai-built-tool` `open-source` `added 2027-01-01` |
+| [Learn How to Use Solar Energy](https://yamicueto.github.io/learn-how-to-use-solar-energy/) | Bilingual interactive web course taking you from basic electricity to designing a PV system. | `solar` `power` `course` `open-source` `added 2027-01-01` |
+| [motulator](https://github.com/Aalto-Electric-Drives/motulator) | Python simulator for motor drives and grid converters with machine models and discrete-time control algorithms. | `power` `motor-drives` `simulator` `open-source` `added 2027-01-01` |
+| [Mini Power Electronics](https://github.com/rootkiller6788/mini-power-electronics) | From-scratch C implementations of rectifiers, inverters, DC-DC converters and motor drives mapped to university courses. | `power` `course` `pbl-project` `open-source` `added 2027-01-01` |
+| [Interactive HTML Labs for Power Electronics](https://zenodo.org/records/23244291) | Thirteen offline interactive HTML labs on power devices, harmonics and controlled/uncontrolled rectifiers from Universidade de Vigo. | `power` `basics` `simulator` `course` `open-source` `added 2027-01-01` |
+| [Motor Control Platform](https://github.com/Mistakey/motor-control-platform) | Hardware-agnostic PMSM FOC platform taking one codebase from PC simulation and tuning to MCU firmware. | `power` `robotics` `motor-drives` `tool` `open-source` `added 2027-01-01` |
+| [ROS 2 3-DOF Arm Course](https://github.com/JosiahSK/ros2-3dof-arm-course) | Apache-2.0 course with 33 lessons building a 3-DOF arm in URDF, Gazebo, MoveIt 2 and ros2_control. | `robotics` `course` `pbl-project` `open-source` `added 2027-01-01` |
+| [Mobile Dual-Arm Robot with MuJoCo and ROS 2](https://github.com/PinkWink/mujoco_ros2_steps) | Step-by-step video-course code building a simulated mobile dual-arm robot with Nav2 and MoveIt. | `robotics` `course` `pbl-project` `open-source` `added 2027-01-01` |
+| [Crunch Nav](https://github.com/CODECRUNCHWORLDWIDE/C59-CRUNCH-NAV) | Free 12-week course on robot navigation: Bayes filters, EKF, particle filters, SLAM and path planning. | `robotics` `course` `open-source` `added 2027-01-01` |
 
 <sub>[⬆ back to top](#contents)</sub>
 
@@ -1532,4 +1548,4 @@ Found a great free or open-source electronics resource? See [CONTRIBUTING.md](CO
 This list is released under CC0 1.0. Each linked resource keeps its own licence.
 
 
-<sub>Last generated 2026-12-31.</sub>
+<sub>Last generated 2027-01-01.</sub>
