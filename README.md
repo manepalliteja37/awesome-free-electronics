@@ -1,6 +1,6 @@
 # Awesome Free Electronics ⚡
 
-![Resources](https://img.shields.io/badge/resources-1429-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
+![Resources](https://img.shields.io/badge/resources-1441-blue) ![License: CC0](https://img.shields.io/badge/license-CC0-green) ![Free](https://img.shields.io/badge/100%25-free%20%26%20open--source-brightgreen)
 
 A curated list of **free and open-source** electronics tools, simulators, calculators, blogs, YouTube channels, courses, free assets and project-based-learning (PBL) projects, from basic electronics to analog, digital, PCB design, embedded systems, IoT, VLSI, FPGA, robotics, PLC, RF, power electronics and more.
 
@@ -19,7 +19,7 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 - [🧾 Calculators & Reference Tools](#calculators--reference-tools) (48)
 - [🗂️ PCB Community Projects & Free Assets](#pcb-community-projects--free-assets) (60)
 - [📺 YouTube, Blogs, Courses, Communities & AI-Built Tools](#youtube-blogs-courses-communities--ai-built-tools) (63)
-- [🆕 Latest Additions](#latest-additions) (729)
+- [🆕 Latest Additions](#latest-additions) (741)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -1534,6 +1534,18 @@ A curated list of **free and open-source** electronics tools, simulators, calcul
 | [ROS 2 3-DOF Arm Course](https://github.com/JosiahSK/ros2-3dof-arm-course) | Apache-2.0 course with 33 lessons building a 3-DOF arm in URDF, Gazebo, MoveIt 2 and ros2_control. | `robotics` `course` `pbl-project` `open-source` `added 2027-01-01` |
 | [Mobile Dual-Arm Robot with MuJoCo and ROS 2](https://github.com/PinkWink/mujoco_ros2_steps) | Step-by-step video-course code building a simulated mobile dual-arm robot with Nav2 and MoveIt. | `robotics` `course` `pbl-project` `open-source` `added 2027-01-01` |
 | [Crunch Nav](https://github.com/CODECRUNCHWORLDWIDE/C59-CRUNCH-NAV) | Free 12-week course on robot navigation: Bayes filters, EKF, particle filters, SLAM and path planning. | `robotics` `course` `open-source` `added 2027-01-01` |
+| [Lobeworks](https://github.com/reihooneh/lobeworks) | Open RF lab of sixteen chained tools (wire antenna MoM solver, Yagi optimiser, matching, link budget, BER) on one tested electromagnetics engine. | `rf` `tool` `calculator` `open-source` `added 2027-01-02` |
+| [Signal Bench](https://khaledmahmudkm.github.io/signalbench/) | Browser apps showing signals in time and frequency domains: sine, Fourier series, aliasing and leakage, with no install. | `dsp` `tool` `simulator` `open-source` `added 2027-01-02` |
+| [G6LBQ Electronics and RF Calculators](https://github.com/G6LBQ/g6lbq-rf-calculators) | 25 offline HTML calculators for ham and homebrew work: receiver line-up, LC resonance, toroids, Si5351 plans. | `rf` `calculator` `tool` `open-source` `added 2027-01-02` |
+| [SDR Workbench](https://github.com/AdityaK2128/sdr-workbench) | RTL-SDR suite with ADS-B map, FM radio, spectrum analyzer, airband listening, satellite tracker and antenna calculator. | `sdr` `tool` `open-source` `added 2027-01-02` |
+| [Oscilloscope Trainer](https://geekychris.github.io/tools/scope-trainer/) | Virtual 4-channel digital storage oscilloscope with triggers, probe compensation and real aliasing to practise scope skills. | `basics` `simulator` `tool` `open-source` `added 2027-01-02` |
+| [RF Lab](https://github.com/polanco1126/RF-Lab) | Single-file interactive tool for learning RF electronics with instrument-style measurement procedures and plots. | `rf` `tool` `simulator` `open-source` `added 2027-01-02` |
+| [RadioBook Antenna Workshop](https://github.com/gregweir/AntennaWorkshop) | Free open-source browser workshop for antenna sizing, Smith chart, feedline loss, matching networks and printable build pages. | `rf` `tool` `calculator` `open-source` `added 2027-01-02` |
+| [Digital Filter Designer](https://geekychris.github.io/tools/digital-filter/) | Design FIR/IIR filters, see Bode and pole-zero plots, test Q15 rounding and export C, CMSIS-DSP or scipy code. | `dsp` `tool` `calculator` `open-source` `added 2027-01-02` |
+| [Antenna Designer](https://github.com/claudiunitu/antenna-designer) | Offline one-file page turning a frequency into a buildable antenna with cutting list, steps and tuning guidance. | `rf` `tool` `calculator` `open-source` `added 2027-01-02` |
+| [Active Filter Lab](https://mm9036922-gif.github.io/active-filter-lab/) | Interactive op-amp filter workbench: Sallen-Key and MFB with knobs, live Bode, scope and spectrum. | `analog` `simulator` `tool` `open-source` `added 2027-01-02` |
+| [DSP Explorables](https://dsp.gundy.dev/) | Light-math interactive DSP pages with an in-browser acoustic modem, synths, pitch shifting and physical modelling. | `dsp` `course` `tool` `open-source` `added 2027-01-02` |
+| [Antenna Lab](https://openantennalab.com/) | Open antenna and microwave designs with horn, patch and slotted-waveguide calculators giving dimensions and 3D models. | `rf` `calculator` `open-source` `added 2027-01-02` |
 
 <sub>[⬆ back to top](#contents)</sub>
 
@@ -1548,4 +1560,4 @@ Found a great free or open-source electronics resource? See [CONTRIBUTING.md](CO
 This list is released under CC0 1.0. Each linked resource keeps its own licence.
 
 
-<sub>Last generated 2027-01-01.</sub>
+<sub>Last generated 2027-01-02.</sub>
